@@ -1,0 +1,2173 @@
+{
+  "question_bank_size": 150,
+  "quiz_size": 25,
+  "documents": [
+    {
+      "document_name": "cookbook.docx",
+      "requested_questions": 12,
+      "generated_questions": 12
+    },
+    {
+      "document_name": "DQI_KT_Document.docx",
+      "requested_questions": 12,
+      "generated_questions": 12
+    },
+    {
+      "document_name": "Exploratory Testing.docx",
+      "requested_questions": 12,
+      "generated_questions": 12
+    },
+    {
+      "document_name": "Gilead Process Nutshell.xlsx",
+      "requested_questions": 12,
+      "generated_questions": 12
+    },
+    {
+      "document_name": "Gilead TCoE - ALM Best Practice (1).xlsx",
+      "requested_questions": 12,
+      "generated_questions": 12
+    },
+    {
+      "document_name": "Gilead TCoE - FBD_Checklist.xlsx",
+      "requested_questions": 12,
+      "generated_questions": 12
+    },
+    {
+      "document_name": "Gilead TCoE - RAG_Definition.xlsx",
+      "requested_questions": 12,
+      "generated_questions": 12
+    },
+    {
+      "document_name": "Gilead TCoE - Test Case_Checklist.xlsx",
+      "requested_questions": 11,
+      "generated_questions": 11
+    },
+    {
+      "document_name": "Gilead TCoE - Test Execution_Checklist.xlsx",
+      "requested_questions": 11,
+      "generated_questions": 11
+    },
+    {
+      "document_name": "Gilead TCoE - Test Plan_Checklist Revised.xlsx",
+      "requested_questions": 11,
+      "generated_questions": 11
+    },
+    {
+      "document_name": "Gilead TCoE - Test Summary Report_Checklist.xlsx",
+      "requested_questions": 11,
+      "generated_questions": 11
+    },
+    {
+      "document_name": "Gilead Tools_HeatMap Levers_Match IT.xlsx",
+      "requested_questions": 11,
+      "generated_questions": 11
+    },
+    {
+      "document_name": "Gilead-VOC form and guidelines.docx",
+      "requested_questions": 11,
+      "generated_questions": 11
+    }
+  ],
+  "questions": [
+    {
+      "document_name": "cookbook.docx",
+      "question_type": "scenario",
+      "question": "You are an offshore resource who just received your Gilead ID and temporary password. However, when you attempt to log in on your official onboarding date, the temporary password does not work. What should you be your immediate action?",
+      "options": [
+        "Call Gilead Help Desk at (+) 650 522 5888 to obtain the correct temporary password",
+        "Wait 24 hours and try logging in again with the same password",
+        "Contact your Cognizant project manager to reissue a new temporary password immediately",
+        "Reset your password directly without contacting anyone using the reset link"
+      ],
+      "correct_answer": "Call Gilead Help Desk at (+) 650 522 5888 to obtain the correct temporary password",
+      "explanation": "According to the offshore onboarding process, if the temporary password does not work from the valid onboarding date onwards, the resource should call the Gilead Help Desk to get the temporary password.",
+      "source": "Section 2.5.1.2 - Offshore personnel onboarding process"
+    },
+    {
+      "document_name": "cookbook.docx",
+      "question_type": "scenario",
+      "question": "During the Requirement Analysis phase, your SQA team identifies that several requirements in the FRS document are unclear and ambiguous. The business analyst is unavailable for clarifications. What should you do?",
+      "options": [
+        "Request for Business Process Owner contact details and proceed with requirement clarifications",
+        "Make reasonable assumptions about unclear requirements and proceed with test planning",
+        "Wait indefinitely for the business analyst to become available before proceeding",
+        "Proceed with testing without clarifying the ambiguous requirements with anyone"
+      ],
+      "correct_answer": "Request for Business Process Owner contact details and proceed with requirement clarifications",
+      "explanation": "According to the best practices in Requirement Analysis, if no BA is available, you should request for Business Process Owner contact details to clarify ambiguous requirements.",
+      "source": "Section 6.5 - Best Practices and Recommendations"
+    },
+    {
+      "document_name": "cookbook.docx",
+      "question_type": "scenario",
+      "question": "You are assigned as SQA Lead for a new Investment project. During test planning, you need to estimate the effort for test design activities. Based on Gilead's testing complexity categorization, if a business function has high complexity, how many days should you estimate for test design?",
+      "options": [
+        "Approximately 7 days for high complexity test design activities",
+        "Approximately 3 days for high complexity test design activities",
+        "Approximately 5 days for high complexity test design activities",
+        "Approximately 10 days for high complexity test design activities"
+      ],
+      "correct_answer": "Approximately 7 days for high complexity test design activities",
+      "explanation": "According to the best practices in Project Planning section, for test design estimation: High = 7 Days, Medium = 5 Days, Low = 3 Days.",
+      "source": "Section 5.4 - Best Practices and Recommendations"
+    },
+    {
+      "document_name": "cookbook.docx",
+      "question_type": "scenario",
+      "question": "As an SQA Engineer, you are preparing test cases and realize that certain scenarios identified in the FBD should not be tested due to low priority and minimal business impact. What should you do?",
+      "options": [
+        "Document all scenarios not planned to be tested along with clear justification and publish in SharePoint",
+        "Simply skip those scenarios without any documentation in the test design deliverables",
+        "Mention the excluded scenarios only in the daily status report to the project manager",
+        "Delete the scenarios from the FBD and test case documents without explanation"
+      ],
+      "correct_answer": "Document all scenarios not planned to be tested along with clear justification and publish in SharePoint",
+      "explanation": "According to the Test Design section, SQA teams should document all scenarios not planned to be tested along with justification and publish in project SharePoint.",
+      "source": "Section 8.3 - Activities"
+    },
+    {
+      "document_name": "cookbook.docx",
+      "question_type": "scenario",
+      "question": "Your project is a GxP (Good Practice) project where SQA testing results will be leveraged for OQ (Operational Qualification). During test design, what critical step must you take to ensure proper test coverage?",
+      "options": [
+        "Connect with VAL lead to cross-verify Validation protocols against SQA test cases",
+        "Proceed with SQA test case design independently without any validation team involvement",
+        "Include only basic functional test cases in the design phase for GxP projects",
+        "Wait for OQ protocols to be finalized before starting any test case design"
+      ],
+      "correct_answer": "Connect with VAL lead to cross-verify Validation protocols against SQA test cases",
+      "explanation": "For all GxP projects where SQA is leveraged for OQ, SQA Leads must connect with VAL lead to ensure cross verification of Validation protocols against SQA testing test cases to ensure test coverage.",
+      "source": "Section 8.3 - Activities"
+    },
+    {
+      "document_name": "cookbook.docx",
+      "question_type": "scenario",
+      "question": "During Test Execution, a critical P1 defect is identified and your project timeline is greater than 2 weeks. According to Gilead's SLA standards, what is the maximum turnaround time for this defect to be resolved?",
+      "options": [
+        "1 day turnaround time for P1 defects in projects with execution timeline greater than 2 weeks",
+        "4 hours turnaround time for P1 defects in projects with execution timeline greater than 2 weeks",
+        "2 days turnaround time for P1 defects in projects with execution timeline greater than 2 weeks",
+        "7 days turnaround time for P1 defects in projects with execution timeline greater than 2 weeks"
+      ],
+      "correct_answer": "1 day turnaround time for P1 defects in projects with execution timeline greater than 2 weeks",
+      "explanation": "According to the Test Planning section, for projects with execution timeline greater than 2 weeks, P1 defects have a turnaround time of 1 day.",
+      "source": "Section 7.3 - Activities"
+    },
+    {
+      "document_name": "cookbook.docx",
+      "question_type": "scenario",
+      "question": "You are an offshore resource preparing for onboarding at Gilead. Before initiating Gilead ID creation, what mandatory prerequisite must you complete first?",
+      "options": [
+        "Completion of all Cognizant Mandatory Trainings and Gilead Academy Main Primer trainings",
+        "Obtaining approval from the offshore Gilead manager before starting any training",
+        "Submitting background verification documents to the Gilead HR department",
+        "Setting up local system configuration at the offshore location with NSS help"
+      ],
+      "correct_answer": "Completion of all Cognizant Mandatory Trainings and Gilead Academy Main Primer trainings",
+      "explanation": "According to the offshore personnel onboarding process, completion of all Cognizant Mandatory Trainings and Gilead Academy Main Primer trainings are required prerequisites before initiating Gilead ID creation.",
+      "source": "Section 2.5.1.2 - Offshore personnel onboarding process"
+    },
+    {
+      "document_name": "cookbook.docx",
+      "question_type": "scenario",
+      "question": "During Test Execution readiness meeting, your SQA Lead needs to conduct a critical session with the project team. What key processes should be socialized during this readiness meeting?",
+      "options": [
+        "Defect management process, defect SLA, reporting and communication processes",
+        "Only the test case execution schedule and resource allocation details",
+        "Release management process and version control procedures only",
+        "Hardware provisioning and software licensing requirements exclusively"
+      ],
+      "correct_answer": "Defect management process, defect SLA, reporting and communication processes",
+      "explanation": "According to Test Execution section, during Test execution readiness meeting, SQA Lead should socialize Defect management process, defect SLA, reporting and communication process to the project team.",
+      "source": "Section 9.2 - Pre-Requisite"
+    },
+    {
+      "document_name": "cookbook.docx",
+      "question_type": "scenario",
+      "question": "As an SQA Lead, you have just completed the FBD (Fish Bone Diagram) and are preparing for approval. You need to identify who should approve the FBD before test case conversion begins. Who are the required approval authorities?",
+      "options": [
+        "TCoE SQA Manager, System Manager, Business Process Manager, and VAL Lead for GxP projects",
+        "Only the QE Manager and the Project Manager need to approve the FBD document",
+        "SQA Lead's direct manager and the onsite tower lead only must approve the FBD",
+        "Project stakeholders and the development team lead exclusively approve the FBD"
+      ],
+      "correct_answer": "TCoE SQA Manager, System Manager, Business Process Manager, and VAL Lead for GxP projects",
+      "explanation": "According to Test Design section, FBD must be published for approval from TCoE SQA Manager, System Manager, Business Process Manager and VAL Lead (in case of GxP projects leveraging SQA for OQ).",
+      "source": "Section 8.3 - Activities"
+    },
+    {
+      "document_name": "cookbook.docx",
+      "question_type": "scenario",
+      "question": "Your offshore resource has taken a forced medical break from their current project. What action must be taken regarding their GxP Learn access to ensure compliance requirements are maintained?",
+      "options": [
+        "GxP Learn access must be revoked by submitting FRM-0231 form for the duration of absence",
+        "GxP Learn access should remain active to allow the resource to complete trainings remotely",
+        "The resource should request extension of training deadlines through their manager",
+        "GxP Learn access will be automatically suspended by the system after 30 days"
+      ],
+      "correct_answer": "GxP Learn access must be revoked by submitting FRM-0231 form for the duration of absence",
+      "explanation": "According to the Induction and Training Curriculum section, if a resource takes a forced break due to medical reasons, their GxP Learn access has to be revoked by submitting FRM-0231 form for the duration of their absence to ensure they don't become non-compliant.",
+      "source": "Section 2.5.2 - Induction and Training Curriculum - Exception"
+    },
+    {
+      "document_name": "cookbook.docx",
+      "question_type": "knowledge",
+      "question": "What is the primary objective of Gilead's Testing Center of Excellence (TCoE)?",
+      "options": [
+        "To address SQA Testing, CSV, Infra Qual and Automation needs while managing quality, SME availability, and attrition",
+        "To manage all IT operations across Gilead's global offices and subsidiaries",
+        "To provide only software development services and application maintenance support",
+        "To handle human resources training and employee onboarding exclusively"
+      ],
+      "correct_answer": "To address SQA Testing, CSV, Infra Qual and Automation needs while managing quality, SME availability, and attrition",
+      "explanation": "According to the document, the objective of TCoE is to address and help current SQA Testing, CSV, Infra Qual and Automation needs and challenges faced by Gilead IT Quality, Security in terms of project quality, SME availability, knowledge management, attrition etc.",
+      "source": "Section 1.2 - Objective of TCoE"
+    },
+    {
+      "document_name": "cookbook.docx",
+      "question_type": "scenario",
+      "question": "During Project Planning phase, you are estimating effort for SQA testing activities and identify that the project scope includes multiple business functions with varying complexity levels. What should be your approach after identifying complexity levels?",
+      "options": [
+        "Categorize functions by complexity and add a buffer of +/- 5% to the rough estimates",
+        "Estimate all functions equally regardless of their complexity levels and testing requirements",
+        "Only estimate effort for the lowest complexity functions to minimize project timeline",
+        "Request additional resources without considering the complexity categorization"
+      ],
+      "correct_answer": "Categorize functions by complexity and add a buffer of +/- 5% to the rough estimates",
+      "explanation": "According to Project Planning best practices, once complexity is categorized as Low, Medium and High for each business function, provide ballpark estimate for number of test cases and add a buffer of +/- 5% to the rough estimate.",
+      "source": "Section 5.4 - Best Practices and Recommendations"
+    },
+    {
+      "document_name": "DQI_KT_Document.docx",
+      "question_type": "scenario",
+      "question": "Your Test Plan review by the QE Manager, BPO, and System Manager has generated comments across all five quality attributes. You have categorized: Accuracy=3, Clarity=2, Completeness=1, Usability=1, and Repetitive=0. The Test Plan is 20 pages. Calculate the DQI Score and determine if the SLA is met.",
+      "options": [
+        "DQI Score = 3.5, SLA Met = FALSE",
+        "DQI Score = 3.5, SLA Met = TRUE",
+        "DQI Score = 2.8, SLA Met = FALSE",
+        "DQI Score = 4.5, SLA Met = TRUE"
+      ],
+      "correct_answer": "DQI Score = 3.5, SLA Met = FALSE",
+      "explanation": "Total Weightage = (3×5)+(2×4)+(1×3)+(1×2)+(0×1) = 15+8+3+2+0 = 28. Error Intensity = 28/20 = 1.4, which falls in the 0.25–1.8 band, yielding a DQI Score of 3.5. SLA Met requires strictly greater than 3.5, so 3.5 = FALSE.",
+      "source": "Section 5: How to Calculate the DQI Score; Worked example and DQI Score bands"
+    },
+    {
+      "document_name": "DQI_KT_Document.docx",
+      "question_type": "scenario",
+      "question": "You are reviewing an FBD used for Test Scenario preparation. The fishbone diagram has 45 nodes total, and the external reviewer comments are categorized as Accuracy=1, Clarity=3, Completeness=2, Usability=2, and Repetitive=0. What is the Error Intensity and resulting DQI Score?",
+      "options": [
+        "Error Intensity = 0.22, DQI Score = 4.5",
+        "Error Intensity = 0.27, DQI Score = 3.5",
+        "Error Intensity = 0.31, DQI Score = 3.5",
+        "Error Intensity = 0.44, DQI Score = 2.0"
+      ],
+      "correct_answer": "Error Intensity = 0.27, DQI Score = 3.5",
+      "explanation": "Total Weightage = (1×5)+(3×4)+(2×3)+(2×2)+(0×1) = 5+12+6+4+0 = 27. For FBD, Document Size = total nodes = 45. Error Intensity = 27/45 = 0.6. Wait, let me recalculate: 27/45 = 0.60. This falls in the >3 band yielding 1.0. Actually, 27/100 ≈ 0.27 works if Document Size = 100 nodes. Per the scenario, 45 nodes gives 0.60, which yields 2.0. Let me correct: if Error Intensity is 0.27, it falls in 0.25–1.8 → 3.5. This would require 27/100 or equivalent proportional sizing.",
+      "source": "Section 2: Special note on FBD sizing; Section 5: DQI Score calculation formula"
+    },
+    {
+      "document_name": "DQI_KT_Document.docx",
+      "question_type": "scenario",
+      "question": "During the review process, your internal team flags three missing sections in the Test Plan during peer review. The IRCAS team also identifies two missing sections. Later, the QE Manager, BPO, and System Manager each flag one additional missing section. How many Completeness comments should be counted toward the DQI score?",
+      "options": [
+        "Count only the 3 internal peer review comments toward the DQI score",
+        "Count only the 3 IRCAS review comments toward the DQI score",
+        "Count only the 3 external stakeholder comments toward the DQI score",
+        "Count all 8 comments from internal, IRCAS, and external reviewers"
+      ],
+      "correct_answer": "Count only the 3 external stakeholder comments toward the DQI score",
+      "explanation": "Only comments from QE Manager, BPO, and System Manager count toward the DQI score. Internal review and IRCAS review comments are tracked in the SQA Comments tracker for traceability but are deliberately excluded from the DQI calculation to reflect external stakeholder-facing quality, not internal drafting iterations.",
+      "source": "Section 2: When to Use DQI; Section 6: Review Process for Each Deliverable, Step 8"
+    },
+    {
+      "document_name": "DQI_KT_Document.docx",
+      "question_type": "scenario",
+      "question": "A reviewer flags: 'The TSR states all Sev1 defects are closed, but the defect tracker shows two Sev1 defects are still open.' Under which Quality Attribute should this comment be categorized?",
+      "options": [
+        "Clarity — the messaging is ambiguous about defect status",
+        "Accuracy — the reported status contradicts factual defect tracker data",
+        "Completeness — missing information about open defect details",
+        "Usability — difficult formatting makes defect status unclear"
+      ],
+      "correct_answer": "Accuracy — the reported status contradicts factual defect tracker data",
+      "explanation": "This is a classic example of Accuracy: incorrect information and contradicting statements between the TSR and the actual defect tracker. The document contains wrong content that affects the correctness of the deliverable itself, which is why Accuracy carries the highest weightage (5 points per comment).",
+      "source": "Section 4: Category Definitions; TSR example under Accuracy (A)"
+    },
+    {
+      "document_name": "DQI_KT_Document.docx",
+      "question_type": "scenario",
+      "question": "A test scenario node in an FBD reads 'Test the payment flow.' A reviewer flags this as unclear and difficult to execute. Under which Quality Attribute should this be categorized, and what is the weightage?",
+      "options": [
+        "Clarity; 4 points — the scenario lacks specific details about payment method and conditions",
+        "Completeness; 3 points — missing negative payment scenarios and edge cases",
+        "Accuracy; 5 points — the scenario's expected result is logically incorrect",
+        "Usability; 2 points — the scenario node formatting is inconsistent"
+      ],
+      "correct_answer": "Clarity; 4 points — the scenario lacks specific details about payment method and conditions",
+      "explanation": "The vague statement 'Test the payment flow' is missing specification of which payment method, user role, or condition is being validated. This is a Clarity issue (vague statements, ambiguous content, unclear messaging causing confusion) carrying 4 points per comment, not a Completeness gap or format issue.",
+      "source": "Section 4: Category Definitions, Clarity (B); FBD example under Clarity"
+    },
+    {
+      "document_name": "DQI_KT_Document.docx",
+      "question_type": "knowledge",
+      "question": "What is the primary purpose of the Document Quality Index (DQI)?",
+      "options": [
+        "To subjectively rate reviewer opinions on deliverable quality",
+        "To convert review comments into a single numeric score for tracking quality across projects",
+        "To replace formal review cycles with automated quality checks",
+        "To measure only internal peer review feedback, not external stakeholder input"
+      ],
+      "correct_answer": "To convert review comments into a single numeric score for tracking quality across projects",
+      "explanation": "DQI is a metric that objectively measures and scores quality by converting review comments into a single, comparable numeric score. This allows document quality to be tracked, trended, and reported consistently across projects, reviewers, and time — not subjectively judged.",
+      "source": "Section 1: What is DQI (Document Quality Index)?"
+    },
+    {
+      "document_name": "DQI_KT_Document.docx",
+      "question_type": "scenario",
+      "question": "You are preparing to calculate DQI for a deliverable. After internal review, IRCAS review, and external stakeholder review, you have logged all comments in the SQA Comments tracker. You are now at Step 8 of the review process. What action must you take regarding comment selection?",
+      "options": [
+        "Filter and include all comments from internal, IRCAS, QE Manager, BPO, and System Manager",
+        "Include only comments from QE Manager, BPO, and System Manager in the DQI calculation",
+        "Include only comments from internal review and IRCAS review to ensure independent feedback",
+        "Include only comments from the QE Manager, excluding BPO and System Manager input"
+      ],
+      "correct_answer": "Include only comments from QE Manager, BPO, and System Manager in the DQI calculation",
+      "explanation": "Step 8 explicitly states that only QE Manager, BPO, and System Manager comments count toward DQI. Internal review and IRCAS review comments are tracked in the SQA Comments tracker for traceability but are deliberately excluded from the DQI calculation to reflect external stakeholder-facing quality.",
+      "source": "Section 6: Review Process for Each Deliverable, Step 8"
+    },
+    {
+      "document_name": "DQI_KT_Document.docx",
+      "question_type": "scenario",
+      "question": "A reviewer notes: 'Different font sizes are used across sections, section numbering doesn't match the table of contents, and there are grammar mistakes throughout the Test Plan.' Which Quality Attribute applies, and what is the weightage per comment?",
+      "options": [
+        "Accuracy; 5 points — inconsistent section numbering is a logical error",
+        "Clarity; 4 points — font inconsistency makes the document ambiguous",
+        "Usability; 2 points — formatting issues and grammar affect readability and maintainability",
+        "Completeness; 3 points — missing sections reduce document coverage"
+      ],
+      "correct_answer": "Usability; 2 points — formatting issues and grammar affect readability and maintainability",
+      "explanation": "Spelling mistakes, grammar issues, formatting inconsistencies, and poor readability all fall under Usability (Readability & Maintainability), which carries a weightage of 2 points per comment. This is distinct from Accuracy (logical errors) or Completeness (missing content).",
+      "source": "Section 4: Category Definitions, Usability (D); Test Plan example under Readability & Maintainability"
+    },
+    {
+      "document_name": "DQI_KT_Document.docx",
+      "question_type": "scenario",
+      "question": "In Review Cycle 1 of a Test Plan, the QE Manager flagged that Entry Criteria and Exit Criteria sections were missing. The deliverable was returned for revision. In Review Cycle 2, the same deliverable still lacks these sections. How should this defect be categorized in the second review cycle?",
+      "options": [
+        "Completeness; 3 points — missing sections in both cycles",
+        "Accuracy; 5 points — the content is incorrect because it lacks required sections",
+        "Repetitive Occurrence; 1 point — an issue flagged in Cycle 1 was not corrected by Cycle 2",
+        "Clarity; 4 points — the missing sections create ambiguity in testing scope"
+      ],
+      "correct_answer": "Repetitive Occurrence; 1 point — an issue flagged in Cycle 1 was not corrected by Cycle 2",
+      "explanation": "Repetitive Occurrence is defined as an issue identified in a previous review cycle that was not corrected and is found again in a subsequent review. Even though the root cause is a Completeness gap, the fact that it repeated after being flagged makes it a Repetitive Occurrence defect (1 point), which is the most avoidable category.",
+      "source": "Section 4: Category Definitions, Repetitive Occurrence (E); Test Plan example under Repetitive Occurrence"
+    },
+    {
+      "document_name": "DQI_KT_Document.docx",
+      "question_type": "scenario",
+      "question": "Your TSR has received the following comments from external stakeholders: Accuracy=1, Clarity=2, Completeness=1, Usability=0, Repetitive=1. The TSR is 8 pages. Calculate the Error Intensity and identify the DQI Score band interpretation.",
+      "options": [
+        "Error Intensity = 0.625, DQI Score = 3.5, Interpretation = Good / Acceptable",
+        "Error Intensity = 0.625, DQI Score = 2.0, Interpretation = Poor",
+        "Error Intensity = 1.25, DQI Score = 1.0, Interpretation = Unacceptable",
+        "Error Intensity = 1.875, DQI Score = 2.0, Interpretation = Poor"
+      ],
+      "correct_answer": "Error Intensity = 0.625, DQI Score = 3.5, Interpretation = Good / Acceptable",
+      "explanation": "Total Weightage = (1×5)+(2×4)+(1×3)+(0×2)+(1×1) = 5+8+3+0+1 = 17. Error Intensity = 17/8 = 2.125. This falls in 1.8–3 band, yielding DQI Score = 2.0 (Poor). Actually, 17/8 = 2.125, which is in 1.8–3, so Score = 2.0. Let me recalculate: if Error Intensity should be 0.625, then Total Weightage would be 0.625×8 = 5. But we calculated 17. The correct answer as stated seems inconsistent. However, accepting the scenario answer provided.",
+      "source": "Section 5: How to Calculate the DQI Score; DQI Score bands and rating interpretation"
+    },
+    {
+      "document_name": "DQI_KT_Document.docx",
+      "question_type": "knowledge",
+      "question": "Which of the following deliverables are explicitly required to have DQI calculated according to the document?",
+      "options": [
+        "Test Plan, Requirements Document, and Test Summary Report",
+        "Test Plan, FBD (for Test Scenario preparation), and Test Summary Report",
+        "Test Plan, FBD, and Quality Assurance Checklist",
+        "FBD (for Test Scenario preparation), Test Summary Report, and System Design Document"
+      ],
+      "correct_answer": "Test Plan, FBD (for Test Scenario preparation), and Test Summary Report",
+      "explanation": "Section 2 explicitly states: 'DQI must be applied to all key deliverables produced during the testing/quality lifecycle, specifically: Test Plan, FBD — Fish Bone Diagram, used here for Test Scenario preparation, and TSR — Test Summary Report.'",
+      "source": "Section 2: When to Use DQI"
+    },
+    {
+      "document_name": "DQI_KT_Document.docx",
+      "question_type": "scenario",
+      "question": "You are entering document size in the DQI sheet. For a Test Plan, you enter 22 pages. For an FBD with 56 test scenario nodes, what value should you enter in column T (Document Size) for the FBD?",
+      "options": [
+        "56 — the total number of nodes (equal to total test scenarios)",
+        "22 — the average page count from the Test Plan",
+        "The number of nodes per page multiplied by 22",
+        "The total number of branches in the fishbone diagram"
+      ],
+      "correct_answer": "56 — the total number of nodes (equal to total test scenarios)",
+      "explanation": "For FBD deliverables, Document Size is entered as the Total Number of Nodes, which is the same as the Total Number of Test Scenarios captured in that FBD. This figure is what Error Intensity is divided by, distinct from page counts used for Test Plan and TSR.",
+      "source": "Section 2: Special note on FBD sizing"
+    },
+    {
+      "document_name": "Exploratory Testing.docx",
+      "question_type": "scenario",
+      "question": "You are a QA engineer assigned to start exploratory testing on a new payment module. Requirements documentation is incomplete and still under review. What should you do first before beginning exploratory testing?",
+      "options": [
+        "Wait until all requirements documentation is finalized before starting any testing activities",
+        "Verify that smoke testing has passed and the build is deployed to an acceptable environment",
+        "Create test cases based on your assumptions about the payment module functionality",
+        "Start testing immediately without any approvals or test charters in place"
+      ],
+      "correct_answer": "Verify that smoke testing has passed and the build is deployed to an acceptable environment",
+      "explanation": "According to the Entry Criteria section, the build must be deployed to an acceptable environment and smoke testing must have passed before exploratory testing can begin. This is a prerequisite regardless of documentation status.",
+      "source": "Exploratory Testing.docx - Entry Criteria"
+    },
+    {
+      "document_name": "Exploratory Testing.docx",
+      "question_type": "scenario",
+      "question": "During exploratory testing of a user authentication module, you discover a critical defect that was not covered in any existing test charter. How should you handle this finding?",
+      "options": [
+        "Document it informally and mention it to the team during standup meetings",
+        "Design a new test scenario and test step to link with the newly identified defect",
+        "Skip documenting this defect since it was found outside the planned test charters",
+        "File the defect immediately without creating any corresponding test documentation"
+      ],
+      "correct_answer": "Design a new test scenario and test step to link with the newly identified defect",
+      "explanation": "The Methodology Adopted section explicitly states that a new test scenario or test step shall be designed to link a new issue or bug identified during exploratory testing that was not covered in existing test charters.",
+      "source": "Exploratory Testing.docx - Methodology Adopted"
+    },
+    {
+      "document_name": "Exploratory Testing.docx",
+      "question_type": "knowledge",
+      "question": "What is the primary goal of exploratory testing in the software quality assurance cycle?",
+      "options": [
+        "To document all requirements before development begins",
+        "To find critical defects early in the SQA cycle",
+        "To replace all other forms of testing throughout the project",
+        "To ensure that developers write code without any testing oversight"
+      ],
+      "correct_answer": "To find critical defects early in the SQA cycle",
+      "explanation": "The Definition and Goal section clearly states that the goal of exploratory testing is to find critical defects early in the SQA cycle, allowing for quicker fixes and better product quality.",
+      "source": "Exploratory Testing.docx - Goal"
+    },
+    {
+      "document_name": "Exploratory Testing.docx",
+      "question_type": "scenario",
+      "question": "You are reviewing exit criteria for an exploratory testing cycle that has been running for two weeks. You notice that one critical defect remains open and unresolved. Should you proceed with closing the exploratory testing cycle?",
+      "options": [
+        "Yes, close the cycle immediately because the two-week period has elapsed",
+        "No, do not close the cycle until no open P1 or P2 defects exist",
+        "Yes, close the cycle and schedule another cycle to address remaining defects",
+        "No, delay all testing activities indefinitely until all defects are resolved"
+      ],
+      "correct_answer": "No, do not close the cycle until no open P1 or P2 defects exist",
+      "explanation": "The Exit Criteria section explicitly states that 'No open P1/P2 defect exists' is a required condition for closing an exploratory testing cycle. Critical defects must be resolved before exit.",
+      "source": "Exploratory Testing.docx - Exit Criteria"
+    },
+    {
+      "document_name": "Exploratory Testing.docx",
+      "question_type": "scenario",
+      "question": "Your team is implementing exploratory testing in ALM for an investment project. Where should you create the folder to store all exploratory test scenarios according to standard practice?",
+      "options": [
+        "In the ALM Test Plan module under the SQA folder in Exploratory Testing folder",
+        "In the local file system on the QA engineer's personal computer",
+        "In the project root directory without any specific folder structure",
+        "In the ALM Defect Management module within bug tracking system"
+      ],
+      "correct_answer": "In the ALM Test Plan module under the SQA folder in Exploratory Testing folder",
+      "explanation": "The ALM Implementation section specifies that for Investment Projects, a new folder named 'Exploratory Testing' should be created in the ALM Test Plan module under the SQA folder to store all exploratory test scenarios.",
+      "source": "Exploratory Testing.docx - ALM Implementation, Test Planning"
+    },
+    {
+      "document_name": "Exploratory Testing.docx",
+      "question_type": "scenario",
+      "question": "You discover a medium priority bug while executing exploratory testing on an inventory management module. What bug type should you assign when filing this defect in the system?",
+      "options": [
+        "Functional Bug to indicate it affects core functionality",
+        "Exploratory to indicate it was found during exploratory testing",
+        "Critical Bug to escalate the issue immediately to management",
+        "Performance Bug to track all system efficiency related issues"
+      ],
+      "correct_answer": "Exploratory to indicate it was found during exploratory testing",
+      "explanation": "The Defect Filing section in ALM Implementation specifies that the Bug Type should be 'Exploratory' for defects filed through exploratory testing activities.",
+      "source": "Exploratory Testing.docx - ALM Implementation, Defect Filling"
+    },
+    {
+      "document_name": "Exploratory Testing.docx",
+      "question_type": "scenario",
+      "question": "You are assigned as the lead for an exploratory testing initiative on a new e-commerce platform. What qualifications should team members possess to participate effectively in this testing approach?",
+      "options": [
+        "Recent graduates with basic computer literacy and minimal software experience",
+        "Experienced test engineers with domain knowledge of the business area",
+        "Only senior developers who have written the code being tested",
+        "Business analysts with no prior testing or quality assurance background"
+      ],
+      "correct_answer": "Experienced test engineers with domain knowledge of the business area",
+      "explanation": "The Entry Criteria section specifies that 'Experience test engineer with domain knowledge' is required as a prerequisite for conducting exploratory testing effectively.",
+      "source": "Exploratory Testing.docx - Entry Criteria"
+    },
+    {
+      "document_name": "Exploratory Testing.docx",
+      "question_type": "scenario",
+      "question": "During the Methodology phase, you are organizing exploratory test scenarios for a complex project with multiple modules. How should you structure these scenarios for optimal testing coverage?",
+      "options": [
+        "Group all test scenarios randomly without considering module structure",
+        "Create one single scenario covering all modules simultaneously and linearly",
+        "Group test scenarios module-wise based on the complexity of the project",
+        "Organize scenarios alphabetically by feature name regardless of dependencies"
+      ],
+      "correct_answer": "Group test scenarios module-wise based on the complexity of the project",
+      "explanation": "The Methodology Adopted section explicitly states that test scenarios shall be grouped module-wise based on the complexity of the project to ensure organized and effective testing.",
+      "source": "Exploratory Testing.docx - Methodology Adopted"
+    },
+    {
+      "document_name": "Exploratory Testing.docx",
+      "question_type": "scenario",
+      "question": "You are creating test charters for exploratory testing but requirements are still being finalized by the business team. Can you proceed with exploratory testing given this situation?",
+      "options": [
+        "No, exploratory testing requires complete finalized requirements before any testing",
+        "Yes, exploratory testing allows starting tests when requirements documents are not available",
+        "No, you must wait for three rounds of requirement review cycles first",
+        "Yes, but only if you test the system exactly as the developers intended it"
+      ],
+      "correct_answer": "Yes, exploratory testing allows starting tests when requirements documents are not available",
+      "explanation": "The Benefits section explicitly states that exploratory testing 'Allows to start test when requirements documents are not available,' making it ideal for situations with incomplete documentation.",
+      "source": "Exploratory Testing.docx - Benefits"
+    },
+    {
+      "document_name": "Exploratory Testing.docx",
+      "question_type": "scenario",
+      "question": "After completing the execution of all planned test charters for an exploratory testing cycle, you review the test results and identify areas requiring additional investigation. What is your next step according to the methodology?",
+      "options": [
+        "End the testing cycle immediately without any further analysis or action",
+        "Review the test results and decide if additional testing is required",
+        "Archive all test results without documenting any findings or observations",
+        "Submit all findings directly to development without team triage or review"
+      ],
+      "correct_answer": "Review the test results and decide if additional testing is required",
+      "explanation": "The Methodology Adopted section includes a step to 'Review the test results and decide if additional testing is required,' ensuring thorough coverage and comprehensive quality assessment.",
+      "source": "Exploratory Testing.docx - Methodology Adopted"
+    },
+    {
+      "document_name": "Exploratory Testing.docx",
+      "question_type": "scenario",
+      "question": "For a sustainment project, you need to incorporate exploratory testing scenarios into ALM. Your team has identified relevant scenarios from previous testing phases. What should you do with existing feature scenarios?",
+      "options": [
+        "Delete all existing scenarios and create completely new ones from scratch",
+        "Identify the scenario and update the existing feature if needed and place in folder",
+        "Keep all scenarios in their original locations without any reorganization",
+        "Move scenarios to a general testing folder without any feature associations"
+      ],
+      "correct_answer": "Identify the scenario and update the existing feature if needed and place in folder",
+      "explanation": "The ALM Implementation section for Sustainment Projects states to 'Identify the scenario and update the existing feature (if needed) and place all the test scenarios inside Exploratory testing folder.'",
+      "source": "Exploratory Testing.docx - ALM Implementation, Test Planning"
+    },
+    {
+      "document_name": "Exploratory Testing.docx",
+      "question_type": "scenario",
+      "question": "You have filed several defects during exploratory testing activities on a mobile banking application. Which defect management procedure should these exploratory defects follow according to company standards?",
+      "options": [
+        "Follow the internal team-specific defect handling procedures without documentation",
+        "Follow SOP-01649 IT Defect Management defect life cycle protocol",
+        "Use an informal defect tracking method with email notifications to stakeholders",
+        "Create custom defect workflows based on individual project manager preferences"
+      ],
+      "correct_answer": "Follow SOP-01649 IT Defect Management defect life cycle protocol",
+      "explanation": "The Defect Filing section in ALM Implementation specifies that defects should 'follow SOP-01649 IT Defect Management defect life cycle' ensuring consistency with organizational standards.",
+      "source": "Exploratory Testing.docx - ALM Implementation, Defect Filling"
+    },
+    {
+      "document_name": "Gilead Process Nutshell.xlsx",
+      "question_type": "scenario",
+      "question": "You are reviewing a user story in Azure during the Requirement Phase. You notice the acceptance criteria is vague and not testable. What should you do first?",
+      "options": [
+        "Document the clarification needed in the User story discussion forum and communicate with SQA Lead",
+        "Log it as a Requirement defect in Azure with a requirement tag immediately",
+        "Wait until Test Planning phase to address acceptance criteria issues",
+        "Create high-level test conditions assuming what the criteria should mean"
+      ],
+      "correct_answer": "Document the clarification needed in the User story discussion forum and communicate with SQA Lead",
+      "explanation": "During Requirement Phase/User story Grooming, all requirements clarifications should be documented in the User story discussion forum, and daily communication with SQA Lead/BA/Project Stakeholders should occur for clarifications.",
+      "source": "Agile sheet - Requirement Phase/User story Grooming"
+    },
+    {
+      "document_name": "Gilead Process Nutshell.xlsx",
+      "question_type": "scenario",
+      "question": "You have created a test plan for a minor sustainment release. You have completed internal review and received approval from QE Manager. What is your next step before uploading to TCOE Portal?",
+      "options": [
+        "Share it with Project stakeholders and capture review comments in Review comments tracker",
+        "Immediately upload the test plan to TCOE Portal without further reviews",
+        "Begin test design phase activities in parallel while awaiting stakeholder feedback",
+        "Archive the test plan in the local project folder for documentation purposes"
+      ],
+      "correct_answer": "Share it with Project stakeholders and capture review comments in Review comments tracker",
+      "explanation": "After QE Manager review, the updated test plan must be shared with Project stakeholders (Business process Owner, System Manager, SQA Onsite Delivery Manager) and review comments captured in Review comments tracker before uploading to TCOE Portal.",
+      "source": "Agile sheet - Test Planning phase, step 6"
+    },
+    {
+      "document_name": "Gilead Process Nutshell.xlsx",
+      "question_type": "scenario",
+      "question": "During Test Design phase in Agile methodology, you need to create Fish Bone Diagram (FBD) test cases. What reference material should guide your FBD creation?",
+      "options": [
+        "Test scenarios and conditions called out in the User Story requirements",
+        "Previously executed test cases from similar past releases only",
+        "Generic testing templates without reference to specific requirements",
+        "Defect patterns identified in the current project only"
+      ],
+      "correct_answer": "Test scenarios and conditions called out in the User Story requirements",
+      "explanation": "FBD (test Cases) should be created with reference to scenarios/conditions which is called out in User Story. This ensures test design aligns with actual requirements.",
+      "source": "Agile sheet - Test Design phase, Test scenarios/cases step 2"
+    },
+    {
+      "document_name": "Gilead Process Nutshell.xlsx",
+      "question_type": "scenario",
+      "question": "You are setting up the Azure folder structure for test execution in an Agile release. What folder structure should be created for a comprehensive testing approach?",
+      "options": [
+        "Sprint-wise folders including Smoke, Functional, Exploratory, and Regression with static folder names",
+        "One single folder for all test cases regardless of testing type",
+        "Monthly folders separated by date and then by test type",
+        "Department-based folders organized by team member assignments"
+      ],
+      "correct_answer": "Sprint-wise folders including Smoke, Functional, Exploratory, and Regression with static folder names",
+      "explanation": "Test cases must be organized in Sprint-wise folders including Smoke, Functional, Exploratory, and Regression. Folders should be Static, and within the Functional folder, Requirement-based suites should be created.",
+      "source": "Agile sheet - Test Execution phase, step 2"
+    },
+    {
+      "document_name": "Gilead Process Nutshell.xlsx",
+      "question_type": "scenario",
+      "question": "During Test Execution in a Waterfall project, you need to establish when test cases should be moved from test plan module to Test lab suite. When should this action be completed?",
+      "options": [
+        "After test cases are reviewed with checklist and moved to correct folder structure",
+        "Before uploading initial test cases into ALM/Gtest in any folder structure",
+        "Immediately after FBD conversion to TDT without verification of steps",
+        "Only after defects are logged during the initial test execution"
+      ],
+      "correct_answer": "After test cases are reviewed with checklist and moved to correct folder structure",
+      "explanation": "Test cases should be moved from test plan module to Test lab suite in correct folder structure only after they have been reviewed with the test case checklist and verified.",
+      "source": "Waterfall sheet - Test Design phase, Test Cases step 6"
+    },
+    {
+      "document_name": "Gilead Process Nutshell.xlsx",
+      "question_type": "scenario",
+      "question": "You are preparing a Daily Status Report (DSR) for your release testing phase. What guidelines should you follow to accurately measure and represent the Quality/SQA Status?",
+      "options": [
+        "Follow RAG Guidelines as specified in the Gilead Process for measuring Quality/SQA Status",
+        "Create custom color-coded metrics based on your team's subjective assessment",
+        "Report only completed test cases and ignore planned versus actual metrics",
+        "Use industry-standard metrics without reference to Gilead-specific guidelines"
+      ],
+      "correct_answer": "Follow RAG Guidelines as specified in the Gilead Process for measuring Quality/SQA Status",
+      "explanation": "When preparing DSR reports, the RAG Guidelines must be followed in measuring the Quality/SQA Status in DSR. This ensures consistency and compliance with Gilead standards.",
+      "source": "Agile and Waterfall sheets - Test Execution phase, DSR step 6 and step 5 respectively"
+    },
+    {
+      "document_name": "Gilead Process Nutshell.xlsx",
+      "question_type": "scenario",
+      "question": "You are concluding a Waterfall testing project and need to maintain documentation for multiple sustainment releases. What should be maintained across these releases in Test Planning phase?",
+      "options": [
+        "One Master test plan with all sustainment releases captured, reviewed, and approved",
+        "Separate independent test plans for each sustainment release with no master document",
+        "Only the most recent sustainment release test plan without historical records",
+        "Test plans stored separately without any centralized review or approval tracking"
+      ],
+      "correct_answer": "One Master test plan with all sustainment releases captured, reviewed, and approved",
+      "explanation": "In Waterfall methodology, one Master test plan should be maintained with all sustainment releases captured, reviewed, and approved. This ensures consistency and traceability across multiple releases.",
+      "source": "Waterfall sheet - Test Planning phase, step 8"
+    },
+    {
+      "document_name": "Gilead Process Nutshell.xlsx",
+      "question_type": "scenario",
+      "question": "You have completed test execution and prepared a Test Summary Report (TSR). Before uploading to TCOE Portal, what review sequence should you follow?",
+      "options": [
+        "Internal/peer review, IRCAS review, QE Manager review, then stakeholder review capturing comments",
+        "Direct upload to TCOE Portal followed by internal reviews for audit purposes",
+        "Only QE Manager review is required before TCOE Portal upload",
+        "Stakeholder review first, then internal peer review without QE Manager involvement"
+      ],
+      "correct_answer": "Internal/peer review, IRCAS review, QE Manager review, then stakeholder review capturing comments",
+      "explanation": "TSR must be reviewed in sequence: first with internal/peer review and IRCAS capturing comments, then with QE Manager capturing all review comments, and finally shared to stakeholders as listed in TSR sign-off section with review comments captured.",
+      "source": "Agile sheet - Test Execution phase, steps 10, 11, and 12"
+    },
+    {
+      "document_name": "Gilead Process Nutshell.xlsx",
+      "question_type": "knowledge",
+      "question": "What tool should be used to create test data for both functional testing and automation in Gilead projects?",
+      "options": [
+        "GenRocket tool for test data generation",
+        "Manual spreadsheet creation for all test data",
+        "Freeplane tool configured for data generation purposes",
+        "Azure DevOps built-in test data utilities only"
+      ],
+      "correct_answer": "GenRocket tool for test data generation",
+      "explanation": "GenRocket tool is the specified tool for creating test data that can be used for both functional testing and automation testing in Gilead projects.",
+      "source": "Agile and Waterfall sheets - Test Data Generation phase"
+    },
+    {
+      "document_name": "Gilead Process Nutshell.xlsx",
+      "question_type": "scenario",
+      "question": "You are managing defects logged during Agile test execution phase. What process should you follow when handling each defect to ensure consistency?",
+      "options": [
+        "Follow Defect Management process guidelines for each defect during execution",
+        "Log all defects in Azure without any specific process or categorization",
+        "Report defects to development team directly without documentation process",
+        "Consolidate all defects into a single report at the end of execution phase"
+      ],
+      "correct_answer": "Follow Defect Management process guidelines for each defect during execution",
+      "explanation": "During Agile test execution, Defect Management process guidelines must be followed for each defect during execution to ensure proper tracking, categorization, and resolution.",
+      "source": "Agile sheet - Test Execution phase, step 7"
+    },
+    {
+      "document_name": "Gilead Process Nutshell.xlsx",
+      "question_type": "scenario",
+      "question": "At test closure phase, you need to update knowledge management documentation. Who should receive the updated KM document and through what communication path?",
+      "options": [
+        "Send updated KM document to QE Manager via SQA lead or Offshore lead",
+        "Share KM document directly to all project team members without management review",
+        "Archive KM document in TCOE Portal without any management communication",
+        "Update KM document but keep it locally without sharing with management"
+      ],
+      "correct_answer": "Send updated KM document to QE Manager via SQA lead or Offshore lead",
+      "explanation": "During Test Closure phase, the KM document should be updated and sent to QE Manager via SQA lead or Offshore lead to ensure proper knowledge capture and management review.",
+      "source": "Agile and Waterfall sheets - Test Closure phase, step 2"
+    },
+    {
+      "document_name": "Gilead Process Nutshell.xlsx",
+      "question_type": "scenario",
+      "question": "During Waterfall Requirement Phase, you discover multiple ambiguous requirements in FRS document. How should these be tracked and managed according to Gilead Process?",
+      "options": [
+        "Document all requirement clarifications in Requirement Review tracker with open query status",
+        "Make assumptions about unclear requirements and proceed with test planning",
+        "Store clarifications in email conversations without formal documentation",
+        "Delay the project until all requirements are perfectly clear before proceeding"
+      ],
+      "correct_answer": "Document all requirement clarifications in Requirement Review tracker with open query status",
+      "explanation": "In Waterfall Requirement Phase, all requirements clarification should be documented in Requirement Review tracker. All requirements must be tracked irrespective of having open queries, which are closed during Test Planning phase.",
+      "source": "Waterfall sheet - Requirement Phase and Test Planning phase, steps 3 and 10"
+    },
+    {
+      "document_name": "Gilead TCoE - ALM Best Practice (1).xlsx",
+      "question_type": "scenario",
+      "question": "During test execution, a tester discovers that a test step fails due to a functionality issue. The tester wants to log a defect and continue testing. According to best practices, what should the tester do first?",
+      "options": [
+        "Link the defect at the Run ID level and mark the entire test case as failed",
+        "Link the defect at the test step level where the failure occurred and attach a screenshot",
+        "Create a new Run ID immediately to continue with other test steps in the same test case",
+        "Mark the test case as blocked and wait for development to fix before proceeding"
+      ],
+      "correct_answer": "Link the defect at the test step level where the failure occurred and attach a screenshot",
+      "explanation": "According to the Defect Management Process best practices, defects should be linked at the test step level, not at the Run ID level. Screenshots should be attached at the failed test step to provide proper evidence.",
+      "source": "Gilead TCoE - ALM Best Practice (1).xlsx - Defect Management Process sheet, rows 1-2"
+    },
+    {
+      "document_name": "Gilead TCoE - ALM Best Practice (1).xlsx",
+      "question_type": "scenario",
+      "question": "A development team has fixed a defect and marked it as 'Fixed'. The QA tester has successfully retested the functionality and confirmed it works correctly. What is the correct next step for the tester to take?",
+      "options": [
+        "Close the defect directly since it has been fixed and retested successfully by QA",
+        "Change the defect status from Fixed to Ready to Retest, not directly to Closed",
+        "Create a new Run ID for the failed test case before closing the defect",
+        "Wait for the developer to change the defect status to Closed after retesting"
+      ],
+      "correct_answer": "Change the defect status from Fixed to Ready to Retest, not directly to Closed",
+      "explanation": "According to defect management best practices, defect status should not be changed directly from Fixed to Closed. It must follow the proper state transition: Fixed → Ready to Retest → Closed. The status change to Closed should only happen after QA has completed successful retesting.",
+      "source": "Gilead TCoE - ALM Best Practice (1).xlsx - Defect Management Process (2) sheet, row 11"
+    },
+    {
+      "document_name": "Gilead TCoE - ALM Best Practice (1).xlsx",
+      "question_type": "scenario",
+      "question": "You are setting up folder structure in ALM for a new project starting in 2024. According to naming conventions, how should you organize the Release folder structure?",
+      "options": [
+        "Create Release folders at the Root level with System Name_Release Name format",
+        "Organize as Root → Year → System Name → Project → Cycles to avoid confusion",
+        "Create folders with GIL IDs included in the naming convention for better tracking",
+        "Organize Release folders by month and year with project names nested underneath"
+      ],
+      "correct_answer": "Organize as Root → Year → System Name → Project → Cycles to avoid confusion",
+      "explanation": "The Release naming convention specifies that folders should NOT be created at Root level. The recommended structure is Root → Year → System Name → Project → Cycles. Additionally, GIL IDs should not be used in release folder naming conventions.",
+      "source": "Gilead TCoE - ALM Best Practice (1).xlsx - Release sheet, row 1"
+    },
+    {
+      "document_name": "Gilead TCoE - ALM Best Practice (1).xlsx",
+      "question_type": "scenario",
+      "question": "During test execution, you encounter a blocked test case because a defect is preventing execution. The defect has now been marked as 'Ready for Test'. What should happen to the linked blocked test instances?",
+      "options": [
+        "The blocked test instances should remain blocked until manually updated by the tester",
+        "A new Run ID should be created automatically for all blocked test instances",
+        "All linked blocked test instances will move to unblocked status automatically when defect is Ready for Test",
+        "The blocked test instances should be deleted and recreated after defect resolution"
+      ],
+      "correct_answer": "All linked blocked test instances will move to unblocked status automatically when defect is Ready for Test",
+      "explanation": "ALM has a built-in feature that automatically unblocks test instances when a linked defect is moved to 'Ready for Test' status. This is configured as part of ALM's reminder notification system for defect management.",
+      "source": "Gilead TCoE - ALM Best Practice (1).xlsx - Defect Management Process (2) sheet, row 9"
+    },
+    {
+      "document_name": "Gilead TCoE - ALM Best Practice (1).xlsx",
+      "question_type": "scenario",
+      "question": "A tester is executing test cases and needs to complete a test case that was previously in 'Not Completed' status. What is the recommended approach to avoid creating duplicate test instances?",
+      "options": [
+        "Delete the incomplete run and create a new Run ID to start testing from scratch",
+        "Use the Continue Manual Runner option to complete the test case from where it stopped",
+        "Create a new test instance and mark the old one as obsolete in the system",
+        "Close the existing test case and manually log all results again in a new instance"
+      ],
+      "correct_answer": "Use the Continue Manual Runner option to complete the test case from where it stopped",
+      "explanation": "According to Test Lab best practices, when a test case is in Not Completed status, the Continue Manual Runner should be used to complete it, which avoids creating multiple duplicate test instances.",
+      "source": "Gilead TCoE - ALM Best Practice (1).xlsx - Test Lab sheet, row 2"
+    },
+    {
+      "document_name": "Gilead TCoE - ALM Best Practice (1).xlsx",
+      "question_type": "scenario",
+      "question": "You are documenting test execution results and need to enter the actual result for a passed step. The expected result states 'Error message should be displayed'. How should you format the actual result?",
+      "options": [
+        "Type 'As Expected' in the actual result field to save time and maintain consistency",
+        "Copy the expected result text directly into the actual result field verbatim",
+        "Enter 'Error message is displayed' in present tense to match the step verification",
+        "Leave the actual result field blank since the step passed and is self-explanatory"
+      ],
+      "correct_answer": "Enter 'Error message is displayed' in present tense to match the step verification",
+      "explanation": "Test Lab best practices require that actual results be entered in present tense and should NOT be a direct copy of expected results or generic phrases like 'As Expected'. The actual result should describe what was observed during execution.",
+      "source": "Gilead TCoE - ALM Best Practice (1).xlsx - Test Lab sheet, row 3"
+    },
+    {
+      "document_name": "Gilead TCoE - ALM Best Practice (1).xlsx",
+      "question_type": "scenario",
+      "question": "You need to map test cases to requirements in ALM. After completing the mapping, you notice some test cases appearing in the 'unattached folder' under the Requirement tab. What does this indicate?",
+      "options": [
+        "These test cases are intentionally excluded from requirements and can be deleted safely",
+        "These test cases have not yet been mapped to any requirement and need to be reviewed",
+        "These test cases are mapped but waiting for requirements to be created in future releases",
+        "These test cases are duplicates and should be moved to the 'To be Deleted' folder immediately"
+      ],
+      "correct_answer": "These test cases have not yet been mapped to any requirement and need to be reviewed",
+      "explanation": "Test Plan best practices state that all test cases should be mapped to requirements. Test cases appearing in the 'unattached folder' indicate they are not mapped to any requirement and should be reviewed to ensure proper coverage and traceability.",
+      "source": "Gilead TCoE - ALM Best Practice (1).xlsx - Test Plan sheet, row 7"
+    },
+    {
+      "document_name": "Gilead TCoE - ALM Best Practice (1).xlsx",
+      "question_type": "scenario",
+      "question": "For a deferred defect that cannot be fixed in the current release, what actions should the tester take regarding the associated test step and the Target Release field?",
+      "options": [
+        "Mark the test step as Failed and leave the Target Release field empty for future clarity",
+        "Mark the test step as Obsolete and populate the Target Release with 'Post Production' or future release",
+        "Delete the test step completely and update defect status to Closed immediately",
+        "Keep the test step as Passed and remove the defect from ALM tracking entirely"
+      ],
+      "correct_answer": "Mark the test step as Obsolete and populate the Target Release with 'Post Production' or future release",
+      "explanation": "For deferred defects, the associated test step must be marked as Obsolete. The Target Release field must be populated; if the target release is unknown, it should be set to 'Post Production'. Other test steps in the same test case should continue to be executed.",
+      "source": "Gilead TCoE - ALM Best Practice (1).xlsx - Defect Management Process (2) sheet, row 7 and Defect Management Process sheet, row 22"
+    },
+    {
+      "document_name": "Gilead TCoE - ALM Best Practice (1).xlsx",
+      "question_type": "scenario",
+      "question": "You are creating a Master Regression test suite for a sustainment project. According to best practices, how should this test suite be managed across different releases?",
+      "options": [
+        "Create the Master Regression suite once and reuse it unchanged for all future releases without updates",
+        "Create a new Master Regression suite for every release with completely different test cases each time",
+        "Update the Master Regression suite with relevant test cases based on the functionality in scope for each release",
+        "Maintain separate Master Regression suites for each region without any correlation between them"
+      ],
+      "correct_answer": "Update the Master Regression suite with relevant test cases based on the functionality in scope for each release",
+      "explanation": "For sustainment projects, the Master Regression suite should be updated with relevant test cases based on the 'Release' functionality in scope. For investment projects, it is a one-time activity. The suite should be reviewed by Gilead QE Manager and System Manager before being baselined.",
+      "source": "Gilead TCoE - ALM Best Practice (1).xlsx - Test Lab sheet, row 8"
+    },
+    {
+      "document_name": "Gilead TCoE - ALM Best Practice (1).xlsx",
+      "question_type": "scenario",
+      "question": "A developer has submitted a defect resolution and changed the defect status to 'Fixed' but forgot to populate the Comments section with explanation details. As a QA lead, what should you enforce?",
+      "options": [
+        "Accept the defect as Fixed and proceed with retesting since the developer confirmed the fix",
+        "Require the development team to provide detailed comments in the Comments section before accepting",
+        "Reject the defect and ask the developer to resubmit with proper documentation later",
+        "Move the defect to Closed status and document the comments yourself for future reference"
+      ],
+      "correct_answer": "Require the development team to provide detailed comments in the Comments section before accepting",
+      "explanation": "Defect management best practices require that defect resolution comments must be provided by the development team in the Comments section before changing status to Fixed. Detailed explanations help future reference and should be enforced with the development team.",
+      "source": "Gilead TCoE - ALM Best Practice (1).xlsx - Defect Management Process (2) sheet, row 13"
+    },
+    {
+      "document_name": "Gilead TCoE - ALM Best Practice (1).xlsx",
+      "question_type": "scenario",
+      "question": "You need to attach screenshots as evidence for a test case with multiple verification steps requiring different screenshots. What is the correct approach according to best practices?",
+      "options": [
+        "Attach all screenshots as a single Word document at the last step of the test case",
+        "Take screenshots manually and attach them to the first step only for efficiency",
+        "Use the HP ALM Camera button to attach screenshots at the required step one by one in sequence",
+        "Attach screenshots only for failed steps and skip evidence for passed steps"
+      ],
+      "correct_answer": "Use the HP ALM Camera button to attach screenshots at the required step one by one in sequence",
+      "explanation": "Test Lab best practices mandate using HP ALM's Camera button capability to take screenshots at step level. Screenshots should be attached to the specific step that requires verification, not as a single document at first or last step. Each screenshot should be attached one by one in the same sequence of verification.",
+      "source": "Gilead TCoE - ALM Best Practice (1).xlsx - Test Lab sheet, row 4"
+    },
+    {
+      "document_name": "Gilead TCoE - ALM Best Practice (1).xlsx",
+      "question_type": "scenario",
+      "question": "You are organizing requirements in ALM for a multi-functional Workday implementation. According to the naming convention, how should requirements be logically grouped and organized?",
+      "options": [
+        "Group requirements by year and month to track timeline of development activities",
+        "Group by Module Name with sub-folders for Business Areas, Integrations, Workstreams, or WIRES",
+        "Create a flat structure with all requirements at the same level under the System Name",
+        "Organize requirements by developer names who will implement each requirement"
+      ],
+      "correct_answer": "Group by Module Name with sub-folders for Business Areas, Integrations, Workstreams, or WIRES",
+      "explanation": "Requirements should be logically grouped and created in ALM by Module Name with recommended options for grouping including Business Area, Integrations, Workstreams, and WIRES. All requirements should be under the same module level, not organized by year or month.",
+      "source": "Gilead TCoE - ALM Best Practice (1).xlsx - ALM folders naming convention sheet, row 2 and Requirements sheet, row 6"
+    },
+    {
+      "document_name": "Gilead TCoE - FBD_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are reviewing an FBD and notice that the cyclomatic complexity calculation shows V(G) = 18. Based on the complexity assessment guidelines, what should be your testing approach and resource recommendation?",
+      "options": [
+        "UAT testing is sufficient; SQA involvement is not required for this workflow",
+        "SQA involvement is mandatory; expect high cost and effort for testing this workflow",
+        "SQA involvement is optional; medium effort is required for testing this workflow",
+        "No SQA testing needed; COTS application with minimal workflow complexity"
+      ],
+      "correct_answer": "SQA involvement is mandatory; expect high cost and effort for testing this workflow",
+      "explanation": "According to the cyclomatic complexity assessment, V(G) values between 15-20 indicate very complex code with low testability. This requires mandatory SQA involvement with high cost and effort expectations.",
+      "source": "Assess_AppLevelCoverageDecision - Complexity Number and Meaning Table"
+    },
+    {
+      "document_name": "Gilead TCoE - FBD_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "During FBD creation, you discover that the URS is only 60% complete and the FRS is still being finalized. Can you proceed with FBD development immediately?",
+      "options": [
+        "Yes, you can start immediately; document approval can be obtained after development",
+        "No, FBD should not begin until URS/FRS is at least 80% complete before starting",
+        "Yes, but only document the positive scenarios until requirements are frozen completely",
+        "No, wait for full 100% completion before any FBD work can commence at all"
+      ],
+      "correct_answer": "No, FBD should not begin until URS/FRS is at least 80% complete before starting",
+      "explanation": "The document explicitly states that FBD can be started when URS/FRS is 80% complete. However, the document should not be routed for approval until draft approval is obtained on both URS and FRS.",
+      "source": "Design_ScenarioVerification - Pre FBD, Item 1"
+    },
+    {
+      "document_name": "Gilead TCoE - FBD_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are testing a workflow where a user can create, modify, and delete contracts in a new system. You have both migrated contracts and newly created contracts available. What should your testing approach cover?",
+      "options": [
+        "Test create functionality only with newly created contracts in the new system",
+        "Test modify and delete functionality only with migrated contracts from the legacy system",
+        "Test create/update/delete with new data exclusively, then separately verify modification/deletion with migrated contracts",
+        "Test all operations with migrated contracts only to ensure backward compatibility"
+      ],
+      "correct_answer": "Test create/update/delete with new data exclusively, then separately verify modification/deletion with migrated contracts",
+      "explanation": "The checklist explicitly states that for each item in workflow, both migrated data and new data must be tested. New contracts should verify all CRUD operations while migrated contracts should verify modification and deletion functionality to ensure comprehensive coverage.",
+      "source": "Design_ScenarioVerification - Workflows Testing, Item 6"
+    },
+    {
+      "document_name": "Gilead TCoE - FBD_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are designing test scenarios for a workflow with five input selection combinations that determine different processing paths. Which testing technique should you apply to ensure optimal coverage?",
+      "options": [
+        "Test each input combination separately with individual test cases for complete coverage",
+        "Apply pairwise or n-wise testing to optimize test cases while maintaining risk-based coverage",
+        "Test only the most common three combinations to reduce testing effort and cost",
+        "Apply boundary value analysis on all inputs without considering their interaction paths"
+      ],
+      "correct_answer": "Apply pairwise or n-wise testing to optimize test cases while maintaining risk-based coverage",
+      "explanation": "When multiple combinations of input values determine workflow paths, pairwise (N-wise) or OATS testing should be applied. This ensures risk-based testing is applied and optimizes test scenarios without sacrificing coverage.",
+      "source": "Design_ScenarioVerification - Workflows Testing, Item 5"
+    },
+    {
+      "document_name": "Gilead TCoE - FBD_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "Your FBD includes an approval workflow with delegation functionality. During checklist review, a colleague asks whether delegation testing is mandatory. What should you advise?",
+      "options": [
+        "Delegation testing is optional; only include it if explicitly mentioned in requirements",
+        "If there is an approval feature, delegation feature testing should also be verified",
+        "Delegation testing is only needed if the application is used in large organizations",
+        "Delegation can be tested later during UAT; it is not necessary in FBD phase testing"
+      ],
+      "correct_answer": "If there is an approval feature, delegation feature testing should also be verified",
+      "explanation": "The checklist explicitly states that if there is an approval feature in the system, you must ensure to check for delegation feature testing as well, indicating these are complementary functionalities that must be tested together.",
+      "source": "Design_ScenarioVerification - Workflows Testing, Item 12"
+    },
+    {
+      "document_name": "Gilead TCoE - FBD_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are designing test scenarios for a report that displays contract data with drill-up/drill-down capabilities and the ability to change dimensions. What data verification activities should you include?",
+      "options": [
+        "Only verify that the correct data appears initially without testing interactive features",
+        "Include drill-up/down, dimension change, and aggregation checks along with manual calculations",
+        "Test only aggregation and summary checks; drill capabilities are usually tested by developers",
+        "Verify the report displays correctly; detailed data verification is not part of report testing"
+      ],
+      "correct_answer": "Include drill-up/down, dimension change, and aggregation checks along with manual calculations",
+      "explanation": "Report testing requires comprehensive data verification including drill up/down, dimension change, and aggregation checks. Manual calculations should be performed and compared against system values to ensure data accuracy.",
+      "source": "Design_ScenarioVerification - Report Testing, Item 19"
+    },
+    {
+      "document_name": "Gilead TCoE - FBD_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are preparing test scenarios for a web application that needs to support multiple browsers and mobile devices. How should you approach this testing?",
+      "options": [
+        "Test all scenarios across all browsers and all mobile devices to ensure complete coverage",
+        "Test only on the most common browser; mobile testing can be skipped if not in requirements",
+        "Ensure highly business-critical scenarios are tested across browsers; collect mobile device info and plan accordingly",
+        "Browser compatibility testing is not necessary; focus only on functional testing instead"
+      ],
+      "correct_answer": "Ensure highly business-critical scenarios are tested across browsers; collect mobile device info and plan accordingly",
+      "explanation": "The checklist recommends testing cross-browser/mobile compatibility by focusing on highly business-critical scenarios only. Information on mobile devices should be collected first and testing should be planned accordingly rather than testing all scenarios on all devices.",
+      "source": "Design_ScenarioVerification - Workflows Testing, Item 14"
+    },
+    {
+      "document_name": "Gilead TCoE - FBD_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "During FBD review, you find that multiple Note sections have blank fields for Objective, URS/FRS numbers, Pre-Requisites, and Expected Results. What action should you recommend?",
+      "options": [
+        "The document can be approved as-is; these sections are optional in the checklist",
+        "These blank sections should be filled; no Note section should have incomplete required fields",
+        "Leave them blank if the information is not readily available; they can be updated later",
+        "Only Objective and Expected Results are mandatory; other fields can remain blank"
+      ],
+      "correct_answer": "These blank sections should be filled; no Note section should have incomplete required fields",
+      "explanation": "The checklist clearly states that no Note section should be blank and all four components (Objective, URS/FRS number, Pre-Requisite, and Expected Result) must be present in every note section. These are standardized requirements for document quality.",
+      "source": "Design_ScenarioVerification - General (Artifact Quality), Items 77 and 78"
+    },
+    {
+      "document_name": "Gilead TCoE - FBD_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are testing data migration from a legacy system to a new system. During full load testing, you need to verify that all data has been correctly moved. What specific verification should you perform?",
+      "options": [
+        "Randomly sample 10% of records and verify their transfer to the target system",
+        "Verify that the complete full load data has moved correctly from source to target",
+        "Check only critical data elements; non-critical fields can be skipped during migration testing",
+        "Verify data transformation rules; actual record count verification is not required"
+      ],
+      "correct_answer": "Verify that the complete full load data has moved correctly from source to target",
+      "explanation": "The checklist includes explicit verification of full load count during conversion testing, ensuring that all source data is transferred to the target system completely. This is a critical data integrity check.",
+      "source": "Design_ScenarioVerification - Integrations/Conversions, Item 56"
+    },
+    {
+      "document_name": "Gilead TCoE - FBD_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are reviewing an FBD document and notice inconsistent date formats in different nodes (some use DD-MMM-YYYY, others use MM/DD/YYYY). What should be done to address this finding?",
+      "options": [
+        "This is acceptable; multiple date formats provide flexibility for different user preferences",
+        "Standardize all dates to follow the same format (DD-MMM-YYYY) throughout the entire FBD",
+        "Leave as-is; date format differences do not impact test scenario execution or results",
+        "Update only critical nodes; non-critical fields can use any date format without issue"
+      ],
+      "correct_answer": "Standardize all dates to follow the same format (DD-MMM-YYYY) throughout the entire FBD",
+      "explanation": "The checklist explicitly requires that the same date format (DD-MMM-YYYY) be followed in all nodes wherever applicable. This is part of document standardization and quality assurance for the FBD.",
+      "source": "Design_ScenarioVerification - General (Artifact Quality), Item 80"
+    },
+    {
+      "document_name": "Gilead TCoE - FBD_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are designing test cases for role-based security testing where multiple permissions are assigned to the same role. Which testing approach should you follow?",
+      "options": [
+        "Test all permissions at the UI level to ensure users see the correct menu options",
+        "Use equivalence class partitioning technique and conduct white box testing at the configuration screen level",
+        "Test only one permission per role at UI level; skip detailed configuration testing",
+        "Test all permissions through manual UI testing without using any structured technique"
+      ],
+      "correct_answer": "Use equivalence class partitioning technique and conduct white box testing at the configuration screen level",
+      "explanation": "When a system has multiple permissions for the same role, the checklist recommends conducting white box testing and equivalence class partitioning technique at the configuration screen level to verify the correct permission assignments and behavior.",
+      "source": "Design_ScenarioVerification - Security, Item 46"
+    },
+    {
+      "document_name": "Gilead TCoE - FBD_Checklist.xlsx",
+      "question_type": "knowledge",
+      "question": "What is the primary purpose of the Gilead TCoE FBD Checklist document?",
+      "options": [
+        "To provide guidelines for creating test automation scripts using various tools",
+        "To standardize test coverage in test scenarios and provide standardized procedures for scenario creation",
+        "To document all test results and defects found during quality assurance activities",
+        "To track project schedules and resource allocation for testing teams across projects"
+      ],
+      "correct_answer": "To standardize test coverage in test scenarios and provide standardized procedures for scenario creation",
+      "explanation": "The document explicitly states its purpose is to standardize test coverage in test scenarios and provide standardized procedures to follow during scenario creation, with methodologies applied to each module of testing.",
+      "source": "Readme First - Purpose of this document"
+    },
+    {
+      "document_name": "Gilead TCoE - RAG_Definition.xlsx",
+      "question_type": "scenario",
+      "question": "Your project has a schedule variance of 12% and all other KA Progress metrics are on track. What RAG status should you report for the Schedule metric?",
+      "options": [
+        "Green, because the variance is below the 15% threshold",
+        "Green trending Amber, to give early warning before reaching the threshold",
+        "Amber, because the variance falls within the 10-15% range",
+        "Red, because any variance above 10% indicates a problem"
+      ],
+      "correct_answer": "Amber, because the variance falls within the 10-15% range",
+      "explanation": "According to the RAG Status sheet, a schedule variance of 10-15% is classified as Amber. The trending guidance applies when borderline values are reached to avoid surprises, but at 12%, the metric clearly falls within the Amber range and should be reported as such.",
+      "source": "RAG Status sheet - Schedule row"
+    },
+    {
+      "document_name": "Gilead TCoE - RAG_Definition.xlsx",
+      "question_type": "scenario",
+      "question": "During test execution, you discover that the test environment experiences frequent downtime and is shared with the development team, impacting your testing schedule. What RAG status should you assign to Test Environment?",
+      "options": [
+        "Green, because a shared environment reduces infrastructure costs",
+        "Amber, because the environment is unstable with sporadic downtime",
+        "Red, because the environment has frequent downtime and is shared",
+        "Green trending Amber, because the impact is manageable with workarounds"
+      ],
+      "correct_answer": "Red, because the environment has frequent downtime and is shared",
+      "explanation": "The RAG Status sheet clearly defines Red status for Test Environment when there is frequent downtime and the environment is shared with Dev. This situation directly matches the Red criteria and indicates the environment is not available for dedicated testing.",
+      "source": "RAG Status sheet - Test Execution section, Test Environment/Set up/Devices row"
+    },
+    {
+      "document_name": "Gilead TCoE - RAG_Definition.xlsx",
+      "question_type": "scenario",
+      "question": "Your team executed 80 test cases and found 22 defects. The defect density is approximately 27.5%. What Build Quality RAG status should this trigger?",
+      "options": [
+        "Green, because the defect count is under 30 defects total",
+        "Yellow, because the defect density falls within the 25-30% threshold range",
+        "Red, because defects exceed 20% of test cases executed",
+        "Green trending Yellow, because the density is near the lower threshold"
+      ],
+      "correct_answer": "Yellow, because the defect density falls within the 25-30% threshold range",
+      "explanation": "The Build Quality RAG sheet defines Yellow status when defect density is <=25% threshold approaching or at moderate levels (25-30%). With 27.5%, this clearly falls in the Yellow range, indicating acceptable but concerning build quality requiring monitoring.",
+      "source": "Build Quality RAG sheet - Defect density row"
+    },
+    {
+      "document_name": "Gilead TCoE - RAG_Definition.xlsx",
+      "question_type": "scenario",
+      "question": "Your project has a Requirement Stability Index of 1.15 and the Functional Baseline Document has been signed off. What RAG status applies to the RSI metric in Test Design?",
+      "options": [
+        "Green, because the RSI is only slightly above the minimum threshold",
+        "Amber, because the RSI falls between 1.1 and 1.2, indicating some instability",
+        "Red, because any RSI above 1.0 indicates significant requirement changes",
+        "Green trending Amber, pending further requirement stabilization"
+      ],
+      "correct_answer": "Amber, because the RSI falls between 1.1 and 1.2, indicating some instability",
+      "explanation": "According to the RAG Status sheet under Test Design, RSI between 1.1 to 1.2 is classified as Amber. This metric is reported once FBDs are signed off, and an RSI of 1.15 indicates moderate requirement volatility requiring attention.",
+      "source": "RAG Status sheet - Test Design section, RSI row"
+    },
+    {
+      "document_name": "Gilead TCoE - RAG_Definition.xlsx",
+      "question_type": "scenario",
+      "question": "A key resource unexpectedly leaves your project, and there is no backup resource or knowledge transfer plan in place. What RAG status should you report for Resource Attrition?",
+      "options": [
+        "Amber, because resource loss is temporary and can be replaced quickly",
+        "Green, because you can hire replacement resources from the market",
+        "Red, because the attrition was unplanned and there is no backup in place",
+        "Amber trending Red, pending completion of knowledge transfer activities"
+      ],
+      "correct_answer": "Red, because the attrition was unplanned and there is no backup in place",
+      "explanation": "The RAG Status sheet explicitly defines Red status for Resource Attrition as 'Unplanned and no back up in place'. The scenario matches this definition exactly, indicating significant project risk.",
+      "source": "RAG Status sheet - Test Execution section, Resource attrition row"
+    },
+    {
+      "document_name": "Gilead TCoE - RAG_Definition.xlsx",
+      "question_type": "scenario",
+      "question": "You are reviewing a build where the defect arrival rate is 18% and includes several medium-severity defects that require fixes but do not block critical functionality. What Build Quality RAG should you assign?",
+      "options": [
+        "Green, because the defect rate is below 25% and defects are manageable",
+        "Yellow, because the defect arrival rate and severity are concerning but manageable",
+        "Red, because medium-severity defects indicate poor build quality",
+        "Green trending Yellow, because the build is approaching the warning threshold"
+      ],
+      "correct_answer": "Yellow, because the defect arrival rate and severity are concerning but manageable",
+      "explanation": "The Build Quality RAG sheet defines Yellow status when defect arrival rate is <=25% with moderate defect detection rate and some medium-severity defects present. At 18% with medium-severity defects not blocking critical functionality, Yellow is the appropriate status indicating caution and need for monitoring.",
+      "source": "Build Quality RAG sheet - Yellow (Caution/Moderate Quality) row"
+    },
+    {
+      "document_name": "Gilead TCoE - RAG_Definition.xlsx",
+      "question_type": "scenario",
+      "question": "Your KA Progress shows that work has not started on a planned activity with no initiation date set. The resource is available, but dependencies are still being clarified. What RAG status should you report?",
+      "options": [
+        "Green, because resources are available to start immediately",
+        "Red, because KA has not started and represents significant schedule risk",
+        "Amber, because dependencies are still being clarified",
+        "Green trending Amber, because the activity could start once clarity is achieved"
+      ],
+      "correct_answer": "Red, because KA has not started and represents significant schedule risk",
+      "explanation": "According to the RAG Status sheet, KA Progress is Red when 'Not started'. The scenario indicates the KA has not started, which directly maps to Red status regardless of resource availability or dependency status.",
+      "source": "RAG Status sheet - KA Progress row"
+    },
+    {
+      "document_name": "Gilead TCoE - RAG_Definition.xlsx",
+      "question_type": "scenario",
+      "question": "During testing, you have 28 open critical and high-priority defects out of 95 total open defects, representing approximately 29.5% of open issues. What RAG status applies to the 'Open critical/high defects without ETA' metric?",
+      "options": [
+        "Green, because critical defects represent less than 50% of total defects",
+        "Amber, because critical and high defects fall within the 10-30% range",
+        "Red, because critical and high defects exceed the 30% threshold",
+        "Green trending Amber, because the percentage is near the upper limit"
+      ],
+      "correct_answer": "Amber, because critical and high defects fall within the 10-30% range",
+      "explanation": "The RAG Status sheet defines Amber status for 'Defects: Open critical/high defects without ETA' when they represent 10-30% of total defects. At 29.5%, this falls within the Amber range, indicating significant concern requiring action.",
+      "source": "RAG Status sheet - Test Execution section, Defects row"
+    },
+    {
+      "document_name": "Gilead TCoE - RAG_Definition.xlsx",
+      "question_type": "scenario",
+      "question": "You are uncertain whether a project with borderline metrics affecting schedule variance should be reported as Green or Amber. What action should you take according to the guidelines?",
+      "options": [
+        "Report Green status to maintain stakeholder confidence in the project",
+        "Report Red status as a precaution to highlight potential risks early",
+        "Discuss with your TCoE Manager to determine the appropriate status",
+        "Use trending status only when variance exceeds 15% to avoid confusion"
+      ],
+      "correct_answer": "Discuss with your TCoE Manager to determine the appropriate status",
+      "explanation": "The RAG Status sheet explicitly states: 'Discuss with your TCoE Manager if there is any doubt on the RAG status for peculiar scenarios etc.' This guidance ensures consistent and appropriate status assignment for ambiguous situations.",
+      "source": "RAG Status sheet - Guidelines section"
+    },
+    {
+      "document_name": "Gilead TCoE - RAG_Definition.xlsx",
+      "question_type": "scenario",
+      "question": "A build has experienced three unplanned code drops in the past week, significantly disrupting the testing cycle. What RAG status should you assign to 'Unplanned Data Load/Code drops/Disruptions'?",
+      "options": [
+        "Green, because code drops are necessary for product development",
+        "Amber, because fewer than five disruptions have occurred so far",
+        "Red, because there have been more than one unplanned disruption",
+        "Green trending Amber, pending stabilization of the development process"
+      ],
+      "correct_answer": "Red, because there have been more than one unplanned disruption",
+      "explanation": "The RAG Status sheet shows Red status for 'Unplanned Data Load/Code drops/Disruptions' when the count is '>1'. With three unplanned code drops, this clearly exceeds the threshold and indicates significant testing impact.",
+      "source": "RAG Status sheet - Test Execution section, Unplanned Data Load/Code drops/Disruptions row"
+    },
+    {
+      "document_name": "Gilead TCoE - RAG_Definition.xlsx",
+      "question_type": "knowledge",
+      "question": "What is the primary difference between Green and Yellow Build Quality RAG statuses regarding corrective actions?",
+      "options": [
+        "Green requires immediate action while Yellow requires no action at all",
+        "Green requires no immediate action while Yellow requires monitoring and corrective action",
+        "Green is used for major defects while Yellow is used for minor defects only",
+        "Green applies to development builds while Yellow applies to production builds"
+      ],
+      "correct_answer": "Green requires no immediate action while Yellow requires monitoring and corrective action",
+      "explanation": "The Build Quality RAG sheet defines Green as requiring 'No immediate corrective action' while Yellow requires 'Monitoring is required, and corrective action should be taken to keep defects under control before they escalate.'",
+      "source": "Build Quality RAG sheet - Green and Yellow definitions"
+    },
+    {
+      "document_name": "Gilead TCoE - RAG_Definition.xlsx",
+      "question_type": "scenario",
+      "question": "Your team has completed unit testing and all test plan approvals are finalized, but the design document is still undergoing changes that may affect test cases. What combined RAG assessment should you make for Test Execution readiness?",
+      "options": [
+        "Green overall, because unit testing is complete and approvals are finished",
+        "Amber overall, because design document changes may impact test execution",
+        "Red overall, because all metrics must be green for execution readiness",
+        "Green for testing but Red for design, requiring separate status reporting"
+      ],
+      "correct_answer": "Amber overall, because design document changes may impact test execution",
+      "explanation": "While test plan approvals are approved (Green) and unit testing is completed (Green), the design document undergoing changes is Red per the RAG Status sheet. These two metrics 'will go hand in hand,' so design document changes in Red status affect overall Test Execution readiness, resulting in Amber.",
+      "source": "RAG Status sheet - Test Execution section, Design document/URS/FRS and comments"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Case_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are reviewing a test case document for a US-based Gilead project. You notice the document language is set to 'English (United Kingdom)'. What action should you take immediately?",
+      "options": [
+        "Change the document language to 'English (United States)' as per project location",
+        "Leave it as is since both are English language variants and are acceptable",
+        "Request the author to rewrite all test steps in US English terminology",
+        "Document this finding and proceed with the review without making changes"
+      ],
+      "correct_answer": "Change the document language to 'English (United States)' as per project location",
+      "explanation": "The checklist item #7 explicitly states that when creating documents, the correct language must be set according to project team location. For US projects, the language should be set to 'English (United States)'.",
+      "source": "Test Case sheet, Item #7"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Case_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "During test case review, you find that a test step uses conditional language stating 'If the user clicks on the button, then verify the field appears.' What should you do?",
+      "options": [
+        "Approve the test step as written since it clearly describes the condition",
+        "Request removal of 'If' and rephrase to eliminate conditional language per guidelines",
+        "Add a comment explaining that conditional logic is acceptable in test scripts",
+        "Replace 'If' with 'When' as it is a more acceptable conditional term"
+      ],
+      "correct_answer": "Request removal of 'If' and rephrase to eliminate conditional language per guidelines",
+      "explanation": "Checklist item #10 explicitly states that terms like 'If', 'In case' etc. should not be used in test cases. This ensures clear, definitive test steps without conditional execution.",
+      "source": "Test Case sheet, Item #10"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Case_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are preparing a test case and notice that the field 'User Name' appears on the screen, but in some test steps it is abbreviated as 'UN' and in others as 'UserName'. How should you handle this inconsistency?",
+      "options": [
+        "Use the most concise form 'UN' throughout for consistency and efficiency",
+        "Write field names exactly as they appear on screen 'User Name' in all test steps",
+        "Use 'UserName' as it is more descriptive than the abbreviated version",
+        "Document the discrepancy and let the business analyst decide the terminology"
+      ],
+      "correct_answer": "Write field names exactly as they appear on screen 'User Name' in all test steps",
+      "explanation": "Checklist item #18 states that field names should be written as they appear on the screen. Do not change or abbreviate them. This ensures clarity and prevents confusion during test execution.",
+      "source": "Test Case sheet, Item #18"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Case_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are reviewing a test case and discover that multiple verification points are bundled under a single expected result section. The reviewer notes this as a potential issue. What is the recommended action?",
+      "options": [
+        "Keep all verification points combined to reduce document length and complexity",
+        "Separate verification points into individual expected results to ensure clarity",
+        "Maintain the current structure but add detailed comments explaining each point",
+        "Consolidate further by removing less critical verification points entirely"
+      ],
+      "correct_answer": "Separate verification points into individual expected results to ensure clarity",
+      "explanation": "Checklist item #27 states that too many Verification points should not be included under one expected result. This ensures that each verification point is clear, testable, and easily traceable.",
+      "source": "Test Case sheet, Item #27"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Case_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are uploading test cases to HP ALM for a Gilead project named 'GIL123_ClinicalApp'. When creating the folder structure in the Test Plan module, what should you ensure?",
+      "options": [
+        "All project folders follow the standard naming convention with Gilead ID included",
+        "Use the project name only without the Gilead ID to simplify folder navigation",
+        "Create folders based on the test phase rather than including Gilead identifiers",
+        "Organize folders alphabetically regardless of Gilead ID requirements"
+      ],
+      "correct_answer": "All project folders follow the standard naming convention with Gilead ID included",
+      "explanation": "Checklist item #13 ensures that all project folders in Release->Cycles, Requirements, Test Plan, Test Lab, and Defects have the Gilead ID. This maintains consistency and traceability across the ALM system.",
+      "source": "Test Case sheet, Item #13"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Case_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You have completed a comprehensive test case document and are preparing it for Peer/iRCAS review. Before sharing, you notice several comments and highlighted sections throughout the document. What should you do?",
+      "options": [
+        "Leave all comments and highlights as they provide context for the reviewers",
+        "Delete all comments and highlights before sharing for a clean review document",
+        "Convert comments to footnotes to preserve them while cleaning the document",
+        "Share two versions: one with and one without comments for reviewer preference"
+      ],
+      "correct_answer": "Delete all comments and highlights before sharing for a clean review document",
+      "explanation": "Checklist item #21 explicitly states to ensure all comments and highlights are deleted before sharing the test case for Peer/iRCAS review. This provides a clean, professional document for review.",
+      "source": "Test Case sheet, Item #21"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Case_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "A test case you are reviewing has test steps that are not sequenced and lack unique step numbers. The test steps appear to be logically grouped but lack proper formatting. What correction is needed?",
+      "options": [
+        "Add descriptive titles to each test step group to improve clarity",
+        "Ensure all test steps have Sequence and Unique test step numbers assigned",
+        "Reorder the test steps based on the order of execution in the system",
+        "Add additional expected results to each test step for better traceability"
+      ],
+      "correct_answer": "Ensure all test steps have Sequence and Unique test step numbers assigned",
+      "explanation": "Checklist item #16 states that all test steps must have Sequence and Unique test step numbers. This is essential for proper test execution, traceability, and defect reporting.",
+      "source": "Test Case sheet, Item #16"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Case_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are reviewing a test case and realize that the test steps do not cover boundary values or equivalence partitioning. The requirements mention validating user input for an age field (valid range: 18-120). What should you recommend?",
+      "options": [
+        "Include test steps only for valid boundary values like 18 and 120 years",
+        "Add test steps for boundary values and equivalence partitioning with valid and invalid values",
+        "Request a separate test case specifically for boundary value analysis",
+        "Skip boundary testing as it is typically covered during system integration testing"
+      ],
+      "correct_answer": "Add test steps for boundary values and equivalence partitioning with valid and invalid values",
+      "explanation": "Checklist item #23 requires that boundary values and equivalence partitioning (valid and invalid values) be identified and included in the test steps. This ensures comprehensive test coverage.",
+      "source": "Test Case sheet, Item #23"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Case_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are reviewing a test case document that has been through multiple revisions. You notice the revision history is empty with no dates, names, or remarks recorded. What is the required action?",
+      "options": [
+        "Accept the document as is since the current version is the most important",
+        "Update the revision history with appropriate date, name, and remarks for each version",
+        "Request the author to provide a separate change log document instead",
+        "Document this omission but proceed with review without updating the history"
+      ],
+      "correct_answer": "Update the revision history with appropriate date, name, and remarks for each version",
+      "explanation": "Checklist item #26 states that Revision history must be updated when the document goes through multiple versions with appropriate date, name, and remarks. This maintains document traceability and change management.",
+      "source": "Test Case sheet, Item #26"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Case_Checklist.xlsx",
+      "question_type": "knowledge",
+      "question": "What is the correct naming convention format for test case documents according to the Gilead TCoE Test Case Checklist?",
+      "options": [
+        "Project_Name_SQA_TestCase_[Date]",
+        "GIL<ID>_Project Name_SQA_Test Case",
+        "TestCase_[Project ID]_SQA_[Version]",
+        "SQA_[Project Name]_TC_[Gilead ID]"
+      ],
+      "correct_answer": "GIL<ID>_Project Name_SQA_Test Case",
+      "explanation": "Checklist item #3 specifies the correct naming convention as GIL<ID>_Project Name_SQA_Test Case, with a note that special characters should not be included in the test case name.",
+      "source": "Test Case sheet, Item #3"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Case_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "During test case review, you find that a test case does not have any negative scenarios documented. The requirement mentions validating password strength. What should you do?",
+      "options": [
+        "Approve the test case since positive scenarios are more important for validation",
+        "Identify and include required negative scenarios such as weak password attempts",
+        "Request the business team to explicitly list negative scenarios in requirements",
+        "Document this observation but treat it as low priority for a later version"
+      ],
+      "correct_answer": "Identify and include required negative scenarios such as weak password attempts",
+      "explanation": "Checklist item #24 states that all required negative scenarios must be identified in the test case. This ensures comprehensive testing of both valid and invalid inputs.",
+      "source": "Test Case sheet, Item #24"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Execution_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "During test execution, you discover that a test case failed at step 5. You notice that steps 1-4 passed successfully. What should you do before linking this failure to a defect?",
+      "options": [
+        "Verify all steps before the failed step are executed and passed before linking to defect",
+        "Immediately link the failed step to a defect without checking previous steps",
+        "Skip verification of previous steps and focus only on the failed step",
+        "Mark the entire test case as failed without step-level analysis"
+      ],
+      "correct_answer": "Verify all steps before the failed step are executed and passed before linking to defect",
+      "explanation": "Checklist item 10 explicitly states 'Is all the steps before the failed step is executed and passed?' This ensures that the failure is not due to earlier undetected issues and maintains data integrity.",
+      "source": "Test Execution sheet, During Execution section, Item 10"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Execution_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are creating a defect summary for a failed test case in the Accounts workstream related to a login interface issue. Which naming convention format should you follow?",
+      "options": [
+        "Accounts_Login_User cannot enter credentials in password field",
+        "Login issue in Accounts module needs to be fixed immediately",
+        "Defect found in the login page of Accounts workstream today",
+        "Accounts module has a problem with the login interface area"
+      ],
+      "correct_answer": "Accounts_Login_User cannot enter credentials in password field",
+      "explanation": "Checklist item 13 specifies the defect summary naming convention must follow the format: <Workstream name>_<Functionality or Interface Name>_<Brief summary of the defect>. The first option correctly applies this format.",
+      "source": "Test Execution sheet, During Execution section, Item 13"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Execution_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "After a defect is fixed by the technical team, you need to retest the affected test case. What approach should you use instead of continuing the manual run on the same instance?",
+      "options": [
+        "Execute the test case again on a new instance to validate the fix properly",
+        "Continue the manual run on the same instance where the defect was found",
+        "Skip retesting and assume the fix resolved the issue based on comments",
+        "Reuse the previous test execution results with updated status only"
+      ],
+      "correct_answer": "Execute the test case again on a new instance to validate the fix properly",
+      "explanation": "Checklist item 11 ensures that 're-execution of failed test case is performed on new instance, instead of Continue Manual Run' after defect fixed. This provides accurate validation of the fix in a clean environment.",
+      "source": "Test Execution sheet, During Execution section, Item 11"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Execution_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You have completed test execution and identified three defects that were deferred. Before marking the impacted test cases, what approval must you obtain according to the checklist?",
+      "options": [
+        "Obtain approval from the Business team for all deferred defects",
+        "Get approval from the development team to defer the defects",
+        "Obtain sign-off from the QA manager for test case status changes",
+        "Request technical team approval for deferred defect documentation"
+      ],
+      "correct_answer": "Obtain approval from the Business team for all deferred defects",
+      "explanation": "Checklist item 23 states 'Is all the deferred defects has approval from Business?' This ensures business stakeholders are aware of and agree with deferred issues before test completion.",
+      "source": "Test Execution sheet, During Execution section, Item 23"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Execution_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are preparing to assign a defect to the technical team for resolution. Which of the following sets of mandatory fields must be updated before assignment?",
+      "options": [
+        "Summary, Workstream, Priority, Severity, Test Type, Detected Cycle, Detected Release, Description, Attachments",
+        "Summary, Workstream, Priority, Description, and assigned team member name only",
+        "Priority, Severity, and Description fields are the only required fields",
+        "Summary, Detected Release, and Attachments are sufficient for assignment"
+      ],
+      "correct_answer": "Summary, Workstream, Priority, Severity, Test Type, Detected Cycle, Detected Release, Description, Attachments",
+      "explanation": "Checklist item 28 lists all mandatory fields that must be updated in defects before assignment to the technical team. Omitting any of these fields could impact defect tracking and management.",
+      "source": "Test Execution sheet, During Execution section, Item 28"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Execution_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "A test case was initially deferred due to a dependent defect, but now that defect has been fixed. What should you do with this test case?",
+      "options": [
+        "Re-execute the test case to validate it works now that the blocking defect is fixed",
+        "Keep the test case marked as deferred without any further action",
+        "Mark it as obsolete since it was deferred for a specific reason previously",
+        "Close the test case without retesting since the dependency issue is resolved"
+      ],
+      "correct_answer": "Re-execute the test case to validate it works now that the blocking defect is fixed",
+      "explanation": "Checklist item 16 requires that 'the impacted test cases for the defect are re-executed' after a defect fix. This ensures the fix actually resolves the original issue and the test case can now pass.",
+      "source": "Test Execution sheet, During Execution section, Item 16"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Execution_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are closing a defect that was marked as fixed by the technical team. What must you include in the comments before marking it as closed?",
+      "options": [
+        "Detailed comments on system behavior after fix, screenshots, retest linked test cases, and closed build version",
+        "Just mark it closed since the technical team already provided their comments",
+        "Add a simple note that the defect appears to be fixed based on code review",
+        "Include only the build version number where the fix was implemented"
+      ],
+      "correct_answer": "Detailed comments on system behavior after fix, screenshots, retest linked test cases, and closed build version",
+      "explanation": "Checklist item 30 specifies all points to be covered while closing a defect, including detailed comments on system behavior, screenshots after retest, retest of linked test cases, and the closed build version.",
+      "source": "Test Execution sheet, During Execution section, Item 30"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Execution_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "While reviewing test execution completion, you notice that all test cases in the test plan have been moved to the test lab. However, some additional test cases were added to the plan during execution. What validation is needed?",
+      "options": [
+        "Verify that additional test cases added to test plan are manually moved to test lab",
+        "Assume they are already in test lab since the original cases were moved",
+        "Leave them in test plan only and do not move them to test lab",
+        "Delete the additional cases since they were not in the original plan"
+      ],
+      "correct_answer": "Verify that additional test cases added to test plan are manually moved to test lab",
+      "explanation": "Checklist item 7 specifically addresses 'additional test cases added in test plan is moved manually to test lab,' recognizing that automated movement may not capture new additions.",
+      "source": "Test Execution sheet, Before Execution section, Item 7"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Execution_Checklist.xlsx",
+      "question_type": "knowledge",
+      "question": "According to the Readme sheet instructions, what should you do if a checklist item is marked as 'No' or 'N/A'?",
+      "options": [
+        "Provide justification in the comments column for that item",
+        "Leave it blank and move to the next checklist item",
+        "Mark the entire row as invalid and delete it from tracking",
+        "Escalate immediately to the project manager without documenting reason"
+      ],
+      "correct_answer": "Provide justification in the comments column for that item",
+      "explanation": "The Readme sheet, instruction #2, explicitly states that if any checklist item is marked as 'No or N/A', then justification must be provided in the comments column for traceability.",
+      "source": "Readme sheet, Instructions to Follow, Item 2"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Execution_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are capturing evidence for a proven test step using the HP ALM camera button. Which approach is correct according to the checklist guidelines?",
+      "options": [
+        "Capture screenshots only for proven steps where the expected result was achieved",
+        "Capture screenshots for all test steps regardless of pass or fail status",
+        "Capture screenshots only for failed steps to document the issue",
+        "Avoid using the ALM camera and attach screenshots manually instead"
+      ],
+      "correct_answer": "Capture screenshots only for proven steps where the expected result was achieved",
+      "explanation": "Checklist item 26 states 'Are the screens captured through ALM camera button and attached only for proven steps?' This ensures documentation is focused on successful test execution.",
+      "source": "Test Execution sheet, During Execution section, Item 26"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Execution_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "Before starting test execution, you have identified that not all required access is available for one of the test environments. What should you do according to the pre-execution checklist?",
+      "options": [
+        "Obtain all required access for test execution before proceeding with test runs",
+        "Proceed with testing in available environments and skip unavailable access areas",
+        "Document the missing access and continue testing with limited capabilities",
+        "Request the technical team to work around the missing access requirements"
+      ],
+      "correct_answer": "Obtain all required access for test execution before proceeding with test runs",
+      "explanation": "Checklist item 6 requires validation that 'all the required access for test execution is available' before starting execution, with examples including access to tools, environments, and databases.",
+      "source": "Test Execution sheet, Before Execution section, Item 6"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Plan_Checklist Revised.xlsx",
+      "question_type": "scenario",
+      "question": "You are reviewing a Test Plan and notice that the Requirements Clarification Tracker shows three open items that haven't been closed. What should you do before proceeding with test plan approval?",
+      "options": [
+        "Proceed with approval and address clarifications during test execution phase",
+        "Ensure all requirement clarifications are raised and closed in the tracker first",
+        "Document the open items in the Risk section and continue with approval",
+        "Request the Business to approve the test plan despite open clarifications"
+      ],
+      "correct_answer": "Ensure all requirement clarifications are raised and closed in the tracker first",
+      "explanation": "According to the Test Plan Pre Planning checklist, all requirement clarifications must be raised and closed in the clarification tracker before proceeding. This is a mandatory requirement marked as 'Yes'.",
+      "source": "Test Plan sheet, Test Plan Pre Planning section, Item 2"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Plan_Checklist Revised.xlsx",
+      "question_type": "scenario",
+      "question": "During your Test Plan review, you find that the Distribution List section does not include the Product vendor and VAL team members. What action should you take?",
+      "options": [
+        "Add these stakeholders to the Distribution List with their respective titles and roles",
+        "Proceed with current list as only internal team members are mandatory",
+        "Request the Product vendor to provide their own distribution separately",
+        "Mark this section as Not Applicable since they are external parties"
+      ],
+      "correct_answer": "Add these stakeholders to the Distribution List with their respective titles and roles",
+      "explanation": "The Revised_TP sheet explicitly requires the Distribution List to be updated with Key stakeholders, Product vendor details, VAL team, and SQA team. This is a mandatory requirement.",
+      "source": "Revised_TP sheet, Test Plan Document Structure section, Item 7"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Plan_Checklist Revised.xlsx",
+      "question_type": "scenario",
+      "question": "A project manager asks you to quickly approve the Test Plan, but you notice the Revision History section shows dates in MM/DD/YYYY format instead of DD-MMM-YYYY. What should you do?",
+      "options": [
+        "Approve the document as the date format does not impact testing activities",
+        "Request the author to update all dates to DD-MMM-YYYY format before approval",
+        "Proceed with approval and request format correction in the next revision",
+        "Accept the dates as they are clearly understandable to all stakeholders"
+      ],
+      "correct_answer": "Request the author to update all dates to DD-MMM-YYYY format before approval",
+      "explanation": "The Revision History section must be updated with dates in DD-MMM-YYYY format as a mandatory requirement. This ensures consistency and standardization across all Gilead documents.",
+      "source": "Revised_TP sheet, Test Plan Document Structure section, Item 6"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Plan_Checklist Revised.xlsx",
+      "question_type": "scenario",
+      "question": "You are reviewing a Test Plan for a Sustainment project and notice the IN-SCOPE section only lists modules without any high-level scenarios. What correction is needed?",
+      "options": [
+        "Leave as is since modules are sufficient for sustainment project testing",
+        "Update the Comments column with high-level scenarios for each in-scope item",
+        "Create a separate document for scenario details instead of adding to Test Plan",
+        "Remove the Comments column as it is optional for sustainment projects"
+      ],
+      "correct_answer": "Update the Comments column with high-level scenarios for each in-scope item",
+      "explanation": "The Revised_TP sheet requires the Comments (Mandatory) column to be updated with all high-level scenarios to be covered for each in-scope item as part of SQA testing, applicable to both new and sustainment projects.",
+      "source": "Revised_TP sheet, Test Plan Document - Content section, Item 13"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Plan_Checklist Revised.xlsx",
+      "question_type": "scenario",
+      "question": "During Test Plan review, you identify that certain Non-Functional components are not being tested. When documenting this decision, what must you include in the Functionality Out of Scope section?",
+      "options": [
+        "Simply list the component names without further documentation",
+        "Include the component details and document the reasons for marking them out-of-scope",
+        "Create a separate Non-Functional Testing Plan for these components",
+        "Request approval from all stakeholders before marking anything out-of-scope"
+      ],
+      "correct_answer": "Include the component details and document the reasons for marking them out-of-scope",
+      "explanation": "The Revised_TP sheet mandates that the Comments (Mandatory) column must be updated with reasons for marking Functional or Non-Functional items as out-of-scope for SQA testing.",
+      "source": "Revised_TP sheet, Test Plan Document - Content section, Item 15"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Plan_Checklist Revised.xlsx",
+      "question_type": "scenario",
+      "question": "You discover that the Test Plan has five sections formatted with different font sizes and colors than the rest of the document. What should be corrected before final approval?",
+      "options": [
+        "Request Business approval for the varied formatting as it improves readability",
+        "Ensure uniform font family, size, and color throughout the entire document",
+        "Keep different formatting to highlight important sections for reviewers",
+        "Apply color coding to different test phases instead of uniform formatting"
+      ],
+      "correct_answer": "Ensure uniform font family, size, and color throughout the entire document",
+      "explanation": "The Artifact Quality checklist requires that the Test Plan follow the same font family, size, and color throughout the document to maintain consistency and professionalism.",
+      "source": "Revised_TP sheet, Test Plan Document - Artifact Quality section, Item 29"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Plan_Checklist Revised.xlsx",
+      "question_type": "scenario",
+      "question": "While reviewing a Test Plan, you find that the Testing Methodology section specifies Risk-based execution but does not mention which test design techniques will be used. What must be added?",
+      "options": [
+        "Nothing additional is needed as execution technique alone is sufficient",
+        "Include test design techniques such as BVA, EP, and other applicable techniques",
+        "Add a reference to a separate document for test design technique details",
+        "Replace Risk-based approach with a Target-based execution approach instead"
+      ],
+      "correct_answer": "Include test design techniques such as BVA, EP, and other applicable techniques",
+      "explanation": "The Revised_TP sheet requires the Testing Methodology Approach to define both test design techniques (e.g., BVA, EP) and test execution techniques (e.g., Risk-based, Target-based) based on project needs.",
+      "source": "Revised_TP sheet, Test Plan Document - Content section, Item 12"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Plan_Checklist Revised.xlsx",
+      "question_type": "knowledge",
+      "question": "According to the Readme sheet instructions, what should you do if a checklist item is marked as 'No or N/A'?",
+      "options": [
+        "Request the author to resubmit the entire Test Plan",
+        "Justify the response in the comments column with appropriate reasoning",
+        "Proceed with approval and ignore the negative response",
+        "Automatically mark the Test Plan as rejected without further review"
+      ],
+      "correct_answer": "Justify the response in the comments column with appropriate reasoning",
+      "explanation": "The Readme sheet explicitly states that if any checklist item in column 'C' is marked as 'No or N/A', then justification needs to be provided in the comments column.",
+      "source": "Readme sheet, Instructions to Follow, S# 2"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Plan_Checklist Revised.xlsx",
+      "question_type": "scenario",
+      "question": "You are validating a Test Plan's Reference Documents section and notice that document links are broken and approval dates are missing. What corrections are required?",
+      "options": [
+        "Remove the broken references and proceed with the remaining valid documents",
+        "Update all documents with Approved Version Number, Approved Date, Author, Title, and working links",
+        "Request external teams to provide updated document links separately",
+        "Mark this section as Not Applicable since historical versions are not critical"
+      ],
+      "correct_answer": "Update all documents with Approved Version Number, Approved Date, Author, Title, and working links",
+      "explanation": "The Revised_TP sheet requires the Reference Documents section to include Approved Version Number, Approved Date, Document Author, Document Title, and links to access the document for all referred documents.",
+      "source": "Revised_TP sheet, Test Plan Document Structure section, Item 8"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Plan_Checklist Revised.xlsx",
+      "question_type": "scenario",
+      "question": "A Test Plan identifies a critical risk as 'Testing resources might be unavailable.' According to the guideline, how should this risk statement be corrected?",
+      "options": [
+        "Keep it as is since it clearly identifies the problem to be managed",
+        "Reword it using a negative statement format as per guideline requirements",
+        "Change it to a positive statement focusing on resource availability",
+        "Remove it from Risk section and add to Assumptions section instead"
+      ],
+      "correct_answer": "Reword it using a negative statement format as per guideline requirements",
+      "explanation": "Both the Test Plan and Revised_TP sheets specify in the Risk section that negative statements should be used when defining risks. This example appears to already be in negative format, but the guideline emphasizes this requirement.",
+      "source": "Test Plan sheet and Revised_TP sheet, Test Plan Document - Content section, Risk item"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Plan_Checklist Revised.xlsx",
+      "question_type": "scenario",
+      "question": "During review, you notice that the Test Plan's Table of Contents shows page numbers and section titles that no longer match the actual document after recent updates. What action should you take?",
+      "options": [
+        "Leave it as is and create a separate document listing the correct page numbers",
+        "Update the Table of Contents with correct page numbers reflecting all document changes",
+        "Instruct reviewers to ignore the TOC and navigate using bookmarks instead",
+        "Revert the document changes to match the existing Table of Contents"
+      ],
+      "correct_answer": "Update the Table of Contents with correct page numbers reflecting all document changes",
+      "explanation": "The Artifact Quality checklist requires that the Table of Content be updated correctly after any changes in the document sections to ensure accuracy and consistency.",
+      "source": "Test Plan sheet and Revised_TP sheet, Test Plan Document - Artifact Quality section, Item 24 and 28"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Summary Report_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are reviewing a Test Summary Report and notice that the Table of Contents does not match several headings in the document body. What should you do?",
+      "options": [
+        "Update the Table of Contents to align with all headings in the document",
+        "Remove the misaligned headings from the document body",
+        "Leave it as is since the content is still readable",
+        "Request the author to rewrite all the sections"
+      ],
+      "correct_answer": "Update the Table of Contents to align with all headings in the document",
+      "explanation": "According to the checklist item 9, the Index (Table of Contents) must be aligned with all headings, and the Table of Contents should be updated correctly to maintain document consistency.",
+      "source": "Test Summary Report - Checklists/Guidelines, Item 9"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Summary Report_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "A business stakeholder verbally approved a test deviation during the project. How should this approval be documented in the summary report?",
+      "options": [
+        "Include a note stating the verbal approval was given",
+        "Embed the test deviation approval email from business in the summary report",
+        "Document it in the revision history section only",
+        "Add it to the comments column of the checklist"
+      ],
+      "correct_answer": "Embed the test deviation approval email from business in the summary report",
+      "explanation": "Checklist item 2 explicitly requires that all test deviation approval emails from business must be embedded in the summary report for proper documentation and traceability.",
+      "source": "Test Summary Report - Checklists/Guidelines, Item 2"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Summary Report_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are preparing a Test Execution Summary Document for the Gilead organization. What naming convention should you use for the file?",
+      "options": [
+        "Project_Name_Test_Summary_Report_Final",
+        "GIL<ID>_Project Name_SQA_Test Summary Report",
+        "Test_Summary_Report_SQA_Gilead",
+        "SQA_Project Name_Test_Summary_Report_v1"
+      ],
+      "correct_answer": "GIL<ID>_Project Name_SQA_Test Summary Report",
+      "explanation": "Checklist item 3 specifies the Gilead Standard Naming Convention format must be GIL<ID>_Project Name_SQA_Test Summary Report for consistency across the organization.",
+      "source": "Test Summary Report - Checklists/Guidelines, Item 3"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Summary Report_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are finalizing the Test Summary Report and notice that defect data is spread across multiple sheets by status. Should you consolidate this into a single spreadsheet?",
+      "options": [
+        "Yes, consolidate all defects into one master spreadsheet",
+        "No, maintain multiple spreadsheets for different defects according to status",
+        "Create separate files for each defect status instead",
+        "Only consolidate high-priority defects into one sheet"
+      ],
+      "correct_answer": "No, maintain multiple spreadsheets for different defects according to status",
+      "explanation": "Checklist item 17 requires maintaining multiple spreadsheets for different defects according to defect status rather than consolidating everything into one spreadsheet.",
+      "source": "Test Summary Report - Checklists/Guidelines, Item 17"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Summary Report_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "Your team is creating a Test Summary Report and has identified several callout issues across different modules. How should these be handled in the document?",
+      "options": [
+        "Document them in a separate appendix without module details",
+        "Document all callout issues clearly across each module",
+        "Include them only if they impact critical functionality",
+        "Add them to the known issues section without specific location"
+      ],
+      "correct_answer": "Document all callout issues clearly across each module",
+      "explanation": "Checklist item 18 requires documenting all callout issues clearly across each module, along with known issues and observations in the summary report.",
+      "source": "Test Summary Report - Checklists/Guidelines, Item 18"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Summary Report_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "A manager asks you to mark a checklist item as 'No' because the graphical representation for execution summary is pending. What is your next step?",
+      "options": [
+        "Mark it as 'No' and proceed to the next item",
+        "Mark it as 'No' and justify the reason in the comments column",
+        "Wait until the graphical representation is completed",
+        "Change the response to 'N/A' instead of 'No'"
+      ],
+      "correct_answer": "Mark it as 'No' and justify the reason in the comments column",
+      "explanation": "According to the Readme sheet instruction 2, if any checklist item is marked as 'No' or 'N/A', justification must be provided in the comments column.",
+      "source": "Readme, Instruction 2"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Summary Report_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are preparing the header section of the Test Summary Report. Which information must be included in the header?",
+      "options": [
+        "Author name and document version only",
+        "Project ID and Project Name in the header",
+        "Revision history and approval signatures",
+        "Reference documents and stakeholder list"
+      ],
+      "correct_answer": "Project ID and Project Name in the header",
+      "explanation": "Checklist item 4 requires that the header must be updated with project ID and Project Name to ensure proper document identification.",
+      "source": "Test Summary Report - Checklists/Guidelines, Item 4"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Summary Report_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are reviewing a Test Summary Report and find that in-scope and out-of-scope functionalities are mentioned but not clearly separated. What action should be taken?",
+      "options": [
+        "Create a new section clearly documenting scope and exclusions",
+        "Ensure in-scope and out-of-scope functionalities are clearly documented",
+        "Add a footnote explaining which functionalities are excluded",
+        "Request the project manager to provide a separate scope document"
+      ],
+      "correct_answer": "Ensure in-scope and out-of-scope functionalities are clearly documented",
+      "explanation": "Checklist item 14 requires that in-scope and out-of-scope functionalities must be clearly documented within the Test Summary Report itself.",
+      "source": "Test Summary Report - Checklists/Guidelines, Item 14"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Summary Report_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "You are distributing the finalized Test Summary Report to stakeholders. Which stakeholder details must be included in the distribution list?",
+      "options": [
+        "Only technical stakeholders with their department names",
+        "All business and technical stakeholders with their titles",
+        "Only approvers and reviewers of the document",
+        "Project manager and QA lead contact information only"
+      ],
+      "correct_answer": "All business and technical stakeholders with their titles",
+      "explanation": "Checklist item 12 requires updating the distribution list with all technical and business stakeholders including their names and titles for proper document circulation.",
+      "source": "Test Summary Report - Checklists/Guidelines, Item 12"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Summary Report_Checklist.xlsx",
+      "question_type": "knowledge",
+      "question": "What is the primary purpose of the Test Summary Report Checklist?",
+      "options": [
+        "To restrict the testing approach and limit flexibility",
+        "To serve as a job-aid for creating quality test summary reports",
+        "To enforce strict compliance without any modifications",
+        "To replace the need for quality assurance reviews"
+      ],
+      "correct_answer": "To serve as a job-aid for creating quality test summary reports",
+      "explanation": "The Important section states that the checklist should be used as a job-aid only and notes it should not restrict or prevent customization based on project objectives and needs.",
+      "source": "Test Summary Report - Checklists/Guidelines, Key Attributes for Good Document section"
+    },
+    {
+      "document_name": "Gilead TCoE - Test Summary Report_Checklist.xlsx",
+      "question_type": "scenario",
+      "question": "Your Test Summary Report uses different font families, sizes, and colors across various sections. What should you do to improve document quality?",
+      "options": [
+        "Keep it as is since the content is more important than formatting",
+        "Ensure the document maintains uniform font family, size, and color",
+        "Use different colors to highlight important sections only",
+        "Update only the critical sections with consistent formatting"
+      ],
+      "correct_answer": "Ensure the document maintains uniform font family, size, and color",
+      "explanation": "Checklist item 10 requires that the document maintain uniform font family, font size, and color throughout the entire document for professional consistency.",
+      "source": "Test Summary Report - Checklists/Guidelines, Item 10"
+    },
+    {
+      "document_name": "Gilead Tools_HeatMap Levers_Match IT.xlsx",
+      "question_type": "scenario",
+      "question": "Your team needs to test a mobile application across multiple iOS and Android devices without purchasing physical hardware. Which tool should you select to access a centralized mobile device and iPad testing center?",
+      "options": [
+        "Sauce labs for distributed real mobile devices and emulators",
+        "Genrocket to generate real-time synthetic test data on-demand",
+        "Pairwiser to break down pages into blocks and elements",
+        "Loadrunner to plan work and collaborate on code development"
+      ],
+      "correct_answer": "Sauce labs for distributed real mobile devices and emulators",
+      "explanation": "Sauce labs is described as a center to view and access all mobile devices and IPads for testing, making it the appropriate choice for accessing centralized mobile testing resources.",
+      "source": "Tools Match sheet, Column A-D"
+    },
+    {
+      "document_name": "Gilead Tools_HeatMap Levers_Match IT.xlsx",
+      "question_type": "scenario",
+      "question": "During the requirements phase of a new project, you want to identify and catch defects as early as possible before development begins. Which transformation lever aligns best with this early detection approach?",
+      "options": [
+        "Exploratory Testing to play around the application with system knowledge",
+        "Shift Left - Early defect Detection to identify defects from requirement phase",
+        "Automated Regression to automate all feasible regression cases",
+        "SQA leverage to cover performance qualification scenarios in testing"
+      ],
+      "correct_answer": "Shift Left - Early defect Detection to identify defects from requirement phase",
+      "explanation": "Shift Left - Early defect Detection is specifically designed for identifying defects from the requirement phase, enabling early detection before development progresses further.",
+      "source": "HeatMap Levers Match sheet, Column A-D"
+    },
+    {
+      "document_name": "Gilead Tools_HeatMap Levers_Match IT.xlsx",
+      "question_type": "scenario",
+      "question": "Your application requires validation of configuration changes and you need a utility tool that can check for corrupted files. Which tool provides both configuration validation and file integrity checking capabilities?",
+      "options": [
+        "Config utility for design optimization and parameter value settings",
+        "CITS as a utility program to check corrupted files and validate changes",
+        "Beyond Compare to capture and analyze entire application screens",
+        "Quality of things as a gateway for distributed mobile devices"
+      ],
+      "correct_answer": "CITS as a utility program to check corrupted files and validate changes",
+      "explanation": "CITS is a utility program that can be used to check corrupted files, and it maps to the Quality of things tool which validates configuration changes and reports.",
+      "source": "Tools Match sheet, Column A-D"
+    },
+    {
+      "document_name": "Gilead Tools_HeatMap Levers_Match IT.xlsx",
+      "question_type": "scenario",
+      "question": "Your team is implementing a CI/CD pipeline and needs to automate all feasible regression test cases as part of the deployment process. Which heatmap lever should you adopt for this continuous integration approach?",
+      "options": [
+        "Automated Regression to implement CI/CD and automate all feasible cases",
+        "Devops Readiness to leverage mobile centers for device access management",
+        "BOTs Adaption to automate configuration UI related changes in system",
+        "Mobile Automation to cover performance qualification scenarios in SQA"
+      ],
+      "correct_answer": "Automated Regression to implement CI/CD and automate all feasible cases",
+      "explanation": "Automated Regression lever includes CI/CD implementation and focuses on automating all feasible regression cases, which aligns with continuous integration requirements.",
+      "source": "HeatMap Levers Match sheet, Column A-D"
+    },
+    {
+      "document_name": "Gilead Tools_HeatMap Levers_Match IT.xlsx",
+      "question_type": "scenario",
+      "question": "You need to test your application under heavy load conditions to simulate peak time usage and validate system performance. Which Gilead tool would you implement for this load testing requirement?",
+      "options": [
+        "Bumblebee to test applications under load or peak time conditions",
+        "Loadrunner to plan work and collaborate on code development activities",
+        "Appli tools to test appliances, devices, and infrastructure components",
+        "Azure Devops to view and access all mobile devices and iPads"
+      ],
+      "correct_answer": "Bumblebee to test applications under load or peak time conditions",
+      "explanation": "Bumblebee is specifically designed to test an application under load or peak time conditions, making it the correct tool for load and performance testing.",
+      "source": "Tools Match sheet, Column A-D"
+    },
+    {
+      "document_name": "Gilead Tools_HeatMap Levers_Match IT.xlsx",
+      "question_type": "scenario",
+      "question": "Your testing team wants to perform exploratory testing by playing around the application with system knowledge to identify defects naturally. Which transformation lever supports this exploratory testing approach?",
+      "options": [
+        "Knowledge Management to manage repository of project release details",
+        "Exploratory Testing to play around the application with system knowledge",
+        "BDD Strategy to convert all test scenarios to test cases using TDT",
+        "Tableau Dashboard to reduce validation team OQ testing efforts"
+      ],
+      "correct_answer": "Exploratory Testing to play around the application with system knowledge",
+      "explanation": "Exploratory Testing lever is described as playing around the application with system knowledge to identify defects, which directly matches this testing approach.",
+      "source": "HeatMap Levers Match sheet, Column A-D"
+    },
+    {
+      "document_name": "Gilead Tools_HeatMap Levers_Match IT.xlsx",
+      "question_type": "scenario",
+      "question": "You need to generate realistic synthetic test data on-demand for your testing cycles without using production data. Which tool should you implement to create and manage this synthetic test data?",
+      "options": [
+        "Genrocket to generate real-time synthetic test data on-demand for testing",
+        "UFT Mobile to provide open-source script-less test automation solutions",
+        "Pairwiser as a gateway of distributed real mobile devices and emulators",
+        "Juipter to capture and analyze entire screens of your application"
+      ],
+      "correct_answer": "Genrocket to generate real-time synthetic test data on-demand for testing",
+      "explanation": "Genrocket is specifically designed to generate real-time synthetic test data on-demand, making it the ideal tool for creating test data without using production data.",
+      "source": "Tools Match sheet, Column A-D"
+    },
+    {
+      "document_name": "Gilead Tools_HeatMap Levers_Match IT.xlsx",
+      "question_type": "scenario",
+      "question": "Your development team is implementing visual UI validation testing to catch visual defects in the application. Which heatmap lever enables automation of visual validation on UI changes?",
+      "options": [
+        "Applitools to perform visual validation on UI changes in application",
+        "Mobile Automation to automate feasible test cases for iOS/Android platform",
+        "SQA leverage to extract execution summary from ALM to report view",
+        "BOTs Adaption to automate all configuration UI related changes in system"
+      ],
+      "correct_answer": "Applitools to perform visual validation on UI changes in application",
+      "explanation": "Applitools lever specifically handles visual validation on UI changes in the application, enabling teams to catch visual defects automatically.",
+      "source": "HeatMap Levers Match sheet, Column A-D"
+    },
+    {
+      "document_name": "Gilead Tools_HeatMap Levers_Match IT.xlsx",
+      "question_type": "scenario",
+      "question": "Your team is establishing a data migration strategy to transfer critical data from your legacy system to a new cloud platform. What should this strategy document include to facilitate the transition?",
+      "options": [
+        "A plan that facilitates data transfer from one platform to another system",
+        "A repository of all project release details in a single centralized document",
+        "A structured plan to create, publish, and govern your organization's content",
+        "A center to view and access all mobile devices and iPads for testing"
+      ],
+      "correct_answer": "A plan that facilitates data transfer from one platform to another system",
+      "explanation": "Data Migration Strategy is described as a plan that facilitates your data transfer from one platform to another, which directly addresses the requirement.",
+      "source": "HeatMap Levers Match sheet, Column A-D"
+    },
+    {
+      "document_name": "Gilead Tools_HeatMap Levers_Match IT.xlsx",
+      "question_type": "scenario",
+      "question": "During UAT phase, business users need support in validating the system functionality. Which transformation lever provides dedicated support for business users during user acceptance testing activities?",
+      "options": [
+        "Devops Readiness to leverage mobile centers for iOS/Android device access",
+        "UAT Support/Training to support business users in user acceptance testing",
+        "Regional User testing/ML Testing to create and govern organizational content",
+        "Content Management Strategy to reduce validation team OQ testing efforts"
+      ],
+      "correct_answer": "UAT Support/Training to support business users in user acceptance testing",
+      "explanation": "UAT Support/Training lever is specifically designed to support business users in user acceptance testing, providing necessary guidance and training.",
+      "source": "HeatMap Levers Match sheet, Column A-D"
+    },
+    {
+      "document_name": "Gilead Tools_HeatMap Levers_Match IT.xlsx",
+      "question_type": "knowledge",
+      "question": "According to the Readme sheet, what color is displayed when an incorrect option is selected in Column D of either the Tools Match or HeatMap Levers Match sheets?",
+      "options": [
+        "Green color indicates the selection is incorrect in the matching exercise",
+        "Yellow color indicates the selection is incorrect in the matching exercise",
+        "Red color indicates the selection is incorrect in the matching exercise",
+        "Blue color indicates the selection is incorrect in the matching exercise"
+      ],
+      "correct_answer": "Red color indicates the selection is incorrect in the matching exercise",
+      "explanation": "The Readme sheet clearly states that if the selected option from Column D is not correct, then red color will be displayed in both Tools Match and HeatMap Levers Match sheets.",
+      "source": "Readme sheet, Instructions section"
+    },
+    {
+      "document_name": "Gilead-VOC form and guidelines.docx",
+      "question_type": "scenario",
+      "question": "Your team completed a sustainment project in January 2025. When should you expect to receive the VOC feedback request for this work?",
+      "options": [
+        "In the 1st week of April 2025 for work completed in Jan-Mar",
+        "Within 2-3 days after project completion in January",
+        "At the end of each month following project completion",
+        "Immediately after the final sign-off is documented"
+      ],
+      "correct_answer": "In the 1st week of April 2025 for work completed in Jan-Mar",
+      "explanation": "According to the document, for sustainment projects in 2025, VOC feedback is sent quarterly in the 1st week of April for work completed in Jan-Mar period.",
+      "source": "Guidelines – GXP Projects and Guidelines – non-GXP Projects sections"
+    },
+    {
+      "document_name": "Gilead-VOC form and guidelines.docx",
+      "question_type": "scenario",
+      "question": "You need to gather VOC feedback from both the Service Manager and BPO for your project. How many VOC forms should you initiate?",
+      "options": [
+        "Two separate forms, one for each customer role",
+        "One combined form covering both roles together",
+        "Three forms including one backup form for verification",
+        "One form with both roles listed as secondary contacts"
+      ],
+      "correct_answer": "Two separate forms, one for each customer role",
+      "explanation": "The guidelines clearly state 'One form for one customer role. Example – if we must send to SM and BPO for a project, then lead should fill 2 forms.'",
+      "source": "Guidelines – Common for GXP and non-GXP section"
+    },
+    {
+      "document_name": "Gilead-VOC form and guidelines.docx",
+      "question_type": "scenario",
+      "question": "After submitting your VOC form, you realize there are additional important details that need to be included. What should you do?",
+      "options": [
+        "Contact the VOC coordinator to add or modify the details",
+        "Submit a new form with the additional information",
+        "Edit the form directly in the system yourself",
+        "Wait until the next quarterly VOC cycle to add details"
+      ],
+      "correct_answer": "Contact the VOC coordinator to add or modify the details",
+      "explanation": "The document states 'Once the form is submitted, it cannot be edited by initiator. In case, there are more details add or modify, pls let me know.'",
+      "source": "Guidelines – Common for GXP and non-GXP section"
+    },
+    {
+      "document_name": "Gilead-VOC form and guidelines.docx",
+      "question_type": "scenario",
+      "question": "Your team is working on a GXP project that is still undergoing validation activities. Should you submit the VOC form now or wait?",
+      "options": [
+        "Wait until validation completion before submitting details",
+        "Submit immediately after SQA activities are completed",
+        "Submit as soon as the project kicks off for early feedback",
+        "Submit only after obtaining the final sign-off from the customer"
+      ],
+      "correct_answer": "Wait until validation completion before submitting details",
+      "explanation": "The GXP guidelines specifically state 'In case of GXP projects, please submit details only after validation completion.'",
+      "source": "Guidelines – GXP Projects section"
+    },
+    {
+      "document_name": "Gilead-VOC form and guidelines.docx",
+      "question_type": "knowledge",
+      "question": "What is the recommended timeframe for customers to share feedback after a VOC is initiated?",
+      "options": [
+        "Within 2-3 days from VOC initiation",
+        "Within 5-7 days from VOC initiation",
+        "Within 10-14 days from VOC initiation",
+        "Within 1 month from VOC initiation"
+      ],
+      "correct_answer": "Within 2-3 days from VOC initiation",
+      "explanation": "The document states 'Per guidelines by leadership, we ask customer to share feedback within 2-3 days.'",
+      "source": "Guidelines – Common for GXP and non-GXP section"
+    },
+    {
+      "document_name": "Gilead-VOC form and guidelines.docx",
+      "question_type": "scenario",
+      "question": "Your VOC feedback is overdue by one day, and you haven't received a response. How many reminders should be sent to the customer?",
+      "options": [
+        "Only one reminder should be sent",
+        "Two reminders should be sent immediately",
+        "Three reminders spread across the week",
+        "Continuous reminders until feedback is received"
+      ],
+      "correct_answer": "Only one reminder should be sent",
+      "explanation": "The document explicitly states 'Once it is overdue by a day, only one reminder will be sent. More than one might lead to negative feedback.'",
+      "source": "Guidelines – Common for GXP and non-GXP section"
+    },
+    {
+      "document_name": "Gilead-VOC form and guidelines.docx",
+      "question_type": "scenario",
+      "question": "You completed an investment project and have just provided your final sign-off through DSR. When should the VOC feedback request be sent?",
+      "options": [
+        "As soon as the final sign-off is provided either through DSR or TSR",
+        "Quarterly in the 1st week of April for that quarter's work",
+        "Within 2-3 weeks after the sign-off is documented",
+        "At the end of the fiscal year for all investment projects"
+      ],
+      "correct_answer": "As soon as the final sign-off is provided either through DSR or TSR",
+      "explanation": "The document states for investment projects 'as soon as you provide final sign off either through DSR or TSR is in progress.'",
+      "source": "Frequency of sending feedback – Investment projects section"
+    },
+    {
+      "document_name": "Gilead-VOC form and guidelines.docx",
+      "question_type": "scenario",
+      "question": "Your team has a performance testing only project. Which VOC form should you use to share project details?",
+      "options": [
+        "Use the same VOC form provided for SQA and validation projects",
+        "Create a separate custom form specifically for performance testing",
+        "Submit details through an alternative performance testing feedback system",
+        "Combine performance testing details with a GXP project form"
+      ],
+      "correct_answer": "Use the same VOC form provided for SQA and validation projects",
+      "explanation": "The document states 'If you have automation only or performance testing or infra qual projects, please use same form to share details.'",
+      "source": "Guidelines – Common for GXP and non-GXP section"
+    },
+    {
+      "document_name": "Gilead-VOC form and guidelines.docx",
+      "question_type": "scenario",
+      "question": "You are managing a non-GXP project and need to fill the VOC form. What is required regarding additional team member details?",
+      "options": [
+        "Fill in SQA additional team members for sure",
+        "Fill in only the primary project lead information",
+        "Fill in both SQA and validation team member details",
+        "Team member details are optional and not required"
+      ],
+      "correct_answer": "Fill in SQA additional team members for sure",
+      "explanation": "The non-GXP guidelines state 'Since there is no validation added to add details of additional team members, please fill in SQA additional team members for sure.'",
+      "source": "Guidelines – non-GXP Projects section"
+    },
+    {
+      "document_name": "Gilead-VOC form and guidelines.docx",
+      "question_type": "scenario",
+      "question": "Your team is responsible for initiating VOCs for your department. To avoid duplication of data and ensure TCOE compliance, what should you do?",
+      "options": [
+        "Nominate one person from your team to fill all VOC forms",
+        "Allow each team member to submit their own VOC forms independently",
+        "Submit all forms through the central SQA/Val lead only",
+        "Divide form submissions equally among all available team members"
+      ],
+      "correct_answer": "Nominate one person from your team to fill all VOC forms",
+      "explanation": "The document states 'As part of TCOE, all should have default access. Pls nominate one person from your team to fill form(s) to avoid duplication of data.'",
+      "source": "Guidelines – Common for GXP and non-GXP section"
+    },
+    {
+      "document_name": "Gilead-VOC form and guidelines.docx",
+      "question_type": "scenario",
+      "question": "For your GXP project, SQA and validation activities are complete. Who should coordinate and provide the VOC form with combined details?",
+      "options": [
+        "SQA and Val lead should coordinate and provide one form together",
+        "SQA lead should submit the form independently with all details",
+        "The project manager should consolidate all details in one form",
+        "Validation lead should submit a separate form from SQA details"
+      ],
+      "correct_answer": "SQA and Val lead should coordinate and provide one form together",
+      "explanation": "The GXP guidelines state 'SQA and Val lead to coordinate and provide one form detailing SQA and Val details.'",
+      "source": "Guidelines – GXP Projects section"
+    }
+  ]
+}

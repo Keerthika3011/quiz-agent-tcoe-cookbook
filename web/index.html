@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section id="start-screen" class="panel">
+      <h1>Document Quiz</h1>
+      <p>Choose documents and answer 25 randomized scenario-based MCQ questions.</p>
+      <h2>Select Documents</h2>
+      <div id="document-filters" class="filters"></div>
+      <button id="start-btn">Start Quiz</button>
+    </section>
+    <section id="quiz-screen" class="panel hidden">
+      <div class="topbar">
+        <span id="progress"></span>
+        <span id="score-preview"></span>
+      </div>
+
+      <h2 id="question-text"></h2>
+      <div id="options"></div>
+
+      <button id="next-btn" disabled>Next</button>
+    </section>
+
+    <section id="result-screen" class="panel hidden">
+      <h1>Quiz Report</h1>
+      <h2 id="final-score"></h2>
+
+      <h2>Topic Performance</h2>
+      <div id="topic-chart"></div>
+
+      <h2>Quiz Review</h2>
+      <div id="report"></div>
+
+      <button id="restart-btn">Retake Quiz</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  color: #1f2933;
+}
+
+.app {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 16px;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+  padding: 28px;
+}
+
+.hidden {
+  display: none;
+}
+
+h1,
+h2 {
+  margin-top: 0;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  padding: 12px 18px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #9aa5b1;
+  cursor: not-allowed;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  color: #52606d;
+  font-weight: bold;
+}
+
+.option {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+  padding: 14px;
+  border: 1px solid #bcccdc;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #1f2933;
+  text-align: left;
+}
+
+.option:hover {
+  background: #eef4ff;
+}
+
+.option.selected {
+  border-color: #2563eb;
+  background: #dbeafe;
+}
+
+.report-item {
+  border-top: 1px solid #d9e2ec;
+  padding: 18px 0;
+}
+
+.correct {
+  color: #15803d;
+  font-weight: bold;
+}
+
+.wrong {
+  color: #b91c1c;
+  font-weight: bold;
+}
+
+.source {
+  color: #52606d;
+  font-size: 14px;
+}
+
+.topic-row {
+  margin: 18px 0;
+}
+
+.topic-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.topic-score {
+  color: #52606d;
+  white-space: nowrap;
+}
+
+.bar-bg {
+  width: 100%;
+  height: 16px;
+  background: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.bar-good {
+  background: #16a34a;
+}
+
+.bar-average {
+  background: #f59e0b;
+}
+
+.bar-low {
+  background: #dc2626;
+}
+
+.topic-suggestion {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #52606d;
+}
+
+.filters {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0 24px;
+}
+
+.filter-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid #d9e2ec;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.filter-option input {
+  width: 18px;
+  height: 18px;
+}
